@@ -1,57 +1,73 @@
 # Academic OS — Local-First Academic Performance Ecosystem
 
-> **Status:** Active · Latest Release **`v7.4.0`** (*The AI & Ecosystem Update*, Feb 2026) · **20 GitHub Releases**
+> **Status:** Active · Active Codebase **`v7.15.2`** (*97 tags · Nov 2026*) · Latest Public Binary Release **`v7.4.0`** (*20 GitHub Releases · Feb 2026*)
 >
 > **Your personal, local-first, AI-assisted academic command center.**
 
-[![Version](https://img.shields.io/github/v/release/Ta-Pc/Academic-OS?label=latest%20version&color=0284C7)](https://github.com/Ta-Pc/Academic-OS/releases)
+[![Public Release](https://img.shields.io/github/v/release/Ta-Pc/Academic-OS?label=public%20release&color=0284C7)](https://github.com/Ta-Pc/Academic-OS/releases)
+[![Active Codebase](https://img.shields.io/badge/active%20codebase-v7.15.2-0F766E)](./CHANGELOG.md)
 [![Downloads](https://img.shields.io/github/downloads/Ta-Pc/Academic-OS/total?color=0F766E)](https://github.com/Ta-Pc/Academic-OS/releases)
-[![Platform](https://img.shields.io/badge/platform-Web%20%7C%20iOS%20%7C%20Android%20%7C%20Windows-1E293B)](https://academic-os.pages.dev)
+[![Platform](https://img.shields.io/badge/platform-Web%20%7C%20iOS%20%7C%20Android%20%7C%20Windows%20%7C%20macOS%20%7C%20Linux-1E293B)](https://academic-os.pages.dev)
 [![License](https://img.shields.io/badge/license-Proprietary%20(Compiled%20Releases)-B45309)](./LICENCE)
 
-**Academic OS** replaces brittle grade spreadsheets with a structured analytics engine that answers three core questions in seconds: **what your workload is**, **how you are performing**, and **how to plan your next term** — all while keeping your academic database local to your device.
+**Academic OS** replaces brittle grade spreadsheets with a structured local-first analytics engine that answers three core questions in seconds: **what your workload is**, **how you are performing**, and **how to plan your next term** — while keeping your academic database on your own device and synced strictly to your own cloud storage.
 
 Built and maintained by **[Sipho Zuma (`@Ta-Pc`)](https://github.com/Ta-Pc)** · Read the full engineering case study in **[PORTFOLIO.md](https://github.com/Ta-Pc/Ta-Pc/blob/main/PORTFOLIO.md#academic-os)**.
 
 ---
 
-## Access & Downloads
+## Engineering Scale (`v7.15.2` Active Build)
 
-**[Open Web App (Instant Access)](https://academic-os.pages.dev)** · **[Browse All 20 Releases](https://github.com/Ta-Pc/Academic-OS/releases)**
-
-| Platform | Runtime / Package | Distribution | Access |
-| :--- | :--- | :--- | :--- |
-| **Web (Browser / PWA)** | SQLite WASM (`sql.js`) | Live (`v7.4.0`) | [academic-os.pages.dev](https://academic-os.pages.dev) |
-| **Android** | Capacitor Native | `Academic-OS.apk` | [GitHub Releases](https://github.com/Ta-Pc/Academic-OS/releases) *(included in `v7.4.0`)* |
-| **iOS** | Capacitor Native | `AcademicOS.ipa` | [GitHub Releases](https://github.com/Ta-Pc/Academic-OS/releases) *(available in `v7.2.1`)* |
-| **Windows** | Electron Desktop | `Academic.OS.exe` | [GitHub Releases](https://github.com/Ta-Pc/Academic-OS/releases) *(available in `v7.2.1`)* |
-
-> **Repository Scope Note:** This public repository hosts the **compiled binary release channel**, product documentation (`docs/`), architecture definition document (`ACADEMIC-OS_DEFINITION_DOCUMENT_v7_with_diagram.pdf`), legal/privacy notices (`LICENCE`, `PRIVACY.md`, `TERMS.md`), and legacy reference modules (`src/legacy/`). Source code is proprietary under [`LICENCE`](./LICENCE).
+| Metric | Verified Value |
+| :--- | :--- |
+| **Clean Source Code** | **~139.4k LOC** (`src/` 136,470 L / 605 files, `electron/` 2,256 L, `android/` 441 L, `ios/` 90 L, `scripts/` 162 L, `study_ai_bridge.py` 289 L — excl. generated CSS/build artifacts) |
+| **Database Evolution** | **46 versioned SQLite migrations** (`001_base_baseline` → `046_content_aware_study_pacer`) |
+| **Automated Testing** | **42 test files · 310 Vitest cases** (incl. 18 MCP integration E2E & 11 `PendingAiMigrationService` tests) |
+| **AI & Agent Surface** | **MCP Server (5 tools)** · **17 in-app Agent tool modules** · **`mlx-voice-kit` local sidecar** (`0 MB` idle VRAM) |
+| **Release History** | **97 tags** in the active private codebase (`v0.9.2` → `v7.15.2`) · **20 public GitHub releases** (through `v7.4.0`) |
 
 ---
 
-## System Architecture
+## Access & Public Binary Downloads
+
+**[Open Web App (Instant Access)](https://academic-os.pages.dev)** · **[Browse All 20 Public Releases](https://github.com/Ta-Pc/Academic-OS/releases)**
+
+| Platform | Runtime / Package | Public Release Distribution | Access |
+| :--- | :--- | :--- | :--- |
+| **Web (Browser / PWA)** | `React 19` + SQLite WASM (`sql.js`) | Live Web Deployment | [academic-os.pages.dev](https://academic-os.pages.dev) |
+| **Android** | `Capacitor 8` Native + Widgets | `Academic-OS.apk` | [GitHub Releases](https://github.com/Ta-Pc/Academic-OS/releases) *(included in `v7.4.0`)* |
+| **iOS** | `Capacitor 8` Native | `AcademicOS.ipa` | [GitHub Releases](https://github.com/Ta-Pc/Academic-OS/releases) *(available in `v7.2.1`)* |
+| **Windows** | `Electron 36` Desktop | `Academic.OS.exe` | [GitHub Releases](https://github.com/Ta-Pc/Academic-OS/releases) *(available in `v7.2.1`)* |
+
+> **Repository Scope & Licensing Note:** Public binary builds on GitHub Releases are currently published through **`v7.4.0`**, while active proprietary development continues at **`v7.15.2`** (documented in [`CHANGELOG.md`](./CHANGELOG.md)). This public repository hosts the **compiled binary release channel**, product documentation (`docs/`), changelog, architecture definition PDF (`ACADEMIC-OS_DEFINITION_DOCUMENT_v7_with_diagram.pdf`), legal/privacy notices (`LICENCE`, `PRIVACY.md`, `TERMS.md`), and legacy reference modules (`src/legacy/`). Source code remains proprietary under [`LICENCE`](./LICENCE).
+
+---
+
+## System Architecture (`v7.15.2`)
 
 ![Academic OS 4-Layer Architecture](./docs/assets/academic-os-architecture.png)
 
 ### Key Architectural Decisions
 
-1. **Local-First SQLite WASM (`sql.js`) Storage** — Runs directly in the browser and native shells without requiring a central application server. Reads stay fast and offline-capable, giving users full ownership of their academic database.
-2. **User-Owned Cloud Sync (Google Drive OAuth 2.0)** — Syncs database/export state through the user's own Google Drive rather than a proprietary multi-tenant backend, engineered with optimized query patterns and cascading soft-delete integrity across devices.
-3. **Human-in-the-Loop AI Governance (`SAVEPOINT` Dry-Run Layer)** — In the companion local AI workflow layer, automated schema/data proposals execute inside a SQLite `SAVEPOINT dry_run_sp`, capture pre/post entity snapshots to compute structured diffs (`dataDiffJson`), roll back cleanly with zero direct mutations to the live database, and stage proposals into `PendingAiMigrations` (`status = 'PENDING'`) for explicit user review before committing.
-4. **Unified Cross-Platform Delivery** — One TypeScript/React/Vite frontend targets Web/PWA (`academic-os.pages.dev`), Desktop (`Electron`), and Mobile (`Capacitor`) via automated GitHub Actions release pipelines.
+1. **Local-First SQLite Engine (`46` Migrations)** — Executes directly in the browser/desktop via `SQLite WASM` (`sql.js 1.13.0`) and natively on mobile via `@capacitor-community/sqlite 7.0.2`. Schema changes evolve safely across **46 versioned migrations** with atomic writes and zero mandatory multi-tenant backend.
+2. **Causal Multi-Device Sync (HLC + Google Drive OAuth 2.0)** — Synchronizes state through the user's own Google Drive (`drive.appdata` / `drive.file`) using a **Hybrid Logical Clock (`HybridLogicalClock.ts`)** for causal ordering, cloud-sync overwrite protection, and cascading soft-delete integrity.
+3. **Off-Main-Thread Analytics & Reactivity** — Moves heavy BI aggregation and analytics work into a dedicated **Web Worker (`analytics.worker.ts`)**, keeping UI interactions and live recalculations responsive alongside `hot-formula-parser` custom tiles.
+4. **Human-in-the-Loop AI & MCP Governance** — Exposes a real **`@modelcontextprotocol/sdk 1.30.0` MCP Server** (stdio transport, **5 tools**: `query_database`, `propose_database_change`, `list_modules`, `get_assessments`, `find_duplicate_assessments`) plus **17 in-app Agent tool modules** guarded by `AgentSafetyGuard`. Automated proposals run inside a SQLite `SAVEPOINT` dry-run, compute entity-level diffs (`dataDiffJson`), roll back cleanly with zero direct mutations, and stage into `PendingAiMigrations` (`status = 'PENDING'`) for explicit human review.
+5. **Local Study AI Sidecar & Obsidian Vault Bridge** — Desktop Electron builds integrate with the shared Apple Silicon **`mlx-voice-kit`** Unix-socket daemon (`Qwen3.5-9B-4bit`, prefix KV snapshot caching, bounded 45-token micro-thinking, `90s` idle-TTL → **`0 MB` GPU VRAM**; hybrid Apple Vision + `PaddleOCR-VL-1.6-4bit`; `Apple 3B` fallback) and a path-traversal-guarded **Obsidian Vault Bridge** (`electron/obsidianBridge.cts`) for inline slides, heading IDs, and AI chapter quizzes.
+6. **Hardened Cross-Platform Packaging** — Desktop builds use `Electron 36` with OS keychain `safeStorage` for cloud API keys (`@google/genai 1.43.0`, direct-from-device HTTPS). Mobile builds use `Capacitor 8` with **5 native Android home-screen widget classes** (`AcademicWidgetProvider`, `AcademicListWidgetProvider`, `WidgetRemoteViewsService`).
 
 ---
 
-## Key Features (`v7.4.0`)
+## Key Capabilities (`v7.4.0` → `v7.15.2`)
 
 | Area | Capabilities |
 | :--- | :--- |
-| **AI Advisor Suite** | Built-in AI chatbot for tailored academic planning and prompt-based Smart Calendar extraction to generate schedules automatically. |
-| **The Choice Hub** | Flexible ingestion allowing users to choose between AI-assisted data extraction or traditional manual CSV imports, with intelligent detection for `Results (%)` and assessment categories. |
-| **Enhanced Sync Engine** | Reduced bandwidth and redundant queries, with resolved cascading soft-delete behavior for multi-device consistency. |
-| **Yearly Ecosystem** | Unified "Year Block" encapsulating semesters into a single yearly overview, with second-level time precision for logging. |
-| **Mobile-First UI** | Refined mobile navigation, floating action button (FAB) positioning, and clean header spacing across viewports. |
+| **AI, MCP & Agent Governance** | Built-in AI Advisor, Smart Calendar extraction, stdio MCP Server (5 tools), 17 guarded Agent tool modules, and `SAVEPOINT` dry-run proposal review (`PendingAiMigrations`). |
+| **Obsidian Study Hub & Local AI** | Path-guarded Obsidian Vault Bridge with inline slide rendering, Markdown heading IDs, AI chapter quiz extraction, review mode, cognitive-load pacing, and `mlx-voice-kit` offline study AI sidecar (`v7.15.x`). |
+| **Practice Diagnostics & Exam Hierarchy** | Dedicated practice session deck, attempt review, lap timer, exam sections & topic hierarchy (`041`), and academic term breaks (`040`). |
+| **Focus Reconciliation & BI Engine** | Lid-close/power-suspend auto-pause reconciliation, App Nap false-pause guard, Web Worker analytics, weekly BI snapshots (`043`), Global Study Effort & Assessment Outcomes cards, `hot-formula-parser`, and `exceljs` export. |
+| **Sync, Notifications & Native Widgets** | Hybrid Logical Clock (`HLC`) sync with overwrite protection, iOS 30-day notification queue budgeting, 7-day daily summary pre-calculation, SQLite notification history, and native Android home-screen widgets. |
+| **Rich Academic Editing** | `KaTeX` math rendering inside Markdown, `@monaco-editor/react`, drag-and-drop workflows (`@dnd-kit`), and Choice Hub CSV/AI data ingestion. |
 
 ---
 
@@ -69,7 +85,7 @@ Built and maintained by **[Sipho Zuma (`@Ta-Pc`)](https://github.com/Ta-Pc)** ·
 
 ---
 
-## Installation
+## Installation (Public Binary Releases)
 
 For step-by-step troubleshooting (including Android unknown-sources and Windows SmartScreen guidance), see the **[Full Installation Guide](./docs/instalation.md)**.
 
@@ -79,36 +95,35 @@ For step-by-step troubleshooting (including Android unknown-sources and Windows 
 3. Data executes locally in your browser via SQLite WASM with optional Google Drive Cloud Sync.
 
 ### Android
-1. Download **`Academic-OS.apk`** from the [Releases page](https://github.com/Ta-Pc/Academic-OS/releases).
+1. Download **`Academic-OS.apk`** from the [Releases page](https://github.com/Ta-Pc/Academic-OS/releases) *(included in `v7.4.0`)*.
 2. Install manually on your device (Android 8.0+ required).
 
 ### iOS
-1. Download **`AcademicOS.ipa`** from the [Releases page](https://github.com/Ta-Pc/Academic-OS/releases) *(see `v7.2.1`)*, or use the Web/PWA install path above.
+1. Download **`AcademicOS.ipa`** from the [Releases page](https://github.com/Ta-Pc/Academic-OS/releases) *(available in `v7.2.1`)*, or use the Web/PWA install path above.
 2. Install via AltStore or Sideloadly (requires Developer Mode enabled on iOS 15+).
 
 ### Windows
-1. Download **`Academic.OS.exe`** from the [Releases page](https://github.com/Ta-Pc/Academic-OS/releases) *(see `v7.2.1`)*.
+1. Download **`Academic.OS.exe`** from the [Releases page](https://github.com/Ta-Pc/Academic-OS/releases) *(available in `v7.2.1`)*.
 2. Follow the setup wizard (Windows 10/11).
 
 ---
 
-## Tech Stack
+## Verified Tech Stack (`v7.15.2`)
 
 | Layer | Technologies |
 | :--- | :--- |
-| **Core Frontend** | React, Vite, TypeScript |
-| **State & Server Cache** | Zustand, TanStack Query |
-| **Local Database** | SQLite (WASM) via `sql.js` |
-| **Intelligence** | Integrated LLM for AI Advisor & Smart Calendar extraction; companion `SAVEPOINT` dry-run proposal pipeline |
-| **Cloud Sync** | Google Drive API (OAuth 2.0) |
-| **Packaging & CI/CD** | Electron (Desktop), Capacitor (Mobile), GitHub Actions |
+| **UI & Frontend** | `React 19.1.1`, `TypeScript ~5.8.2`, `Vite 6.4.1`, `Tailwind CSS 3.4.3`, `react-router-dom 7.9.3`, `Framer Motion 12.26.0`, `Recharts 2.12.0`, `KaTeX 0.16.45`, `@monaco-editor/react 4.7.0` |
+| **State & Validation** | `Zustand 5.0.8`, `TanStack Query 5.90.16`, `Immer 10.1.3`, `Zod 4.1.11` |
+| **Storage, Sync & Compute** | `SQLite WASM` (`sql.js 1.13.0`), `@capacitor-community/sqlite 7.0.2`, `localforage`, **46 migrations**, **Hybrid Logical Clock (`HLC`)**, `Google Drive API (OAuth 2.0)`, Web Worker analytics, `hot-formula-parser`, `exceljs` |
+| **AI, MCP & Local Study Engine** | `@google/genai 1.43.0`, `@modelcontextprotocol/sdk 1.30.0` (5 tools), **17 Agent tool modules**, `SAVEPOINT` dry-run staging, `mlx-voice-kit` (`Qwen3.5-9B-4bit`, `90s` idle → `0 MB` VRAM), `obsidianBridge.cts` |
+| **Packaging, Testing & CI/CD** | `Electron 36.3.2` (`electron-builder 26`, `safeStorage`), `Capacitor 8.0.0` (Android/iOS + 5 native Android widget classes), `Vitest 3.2.4` (**310 tests / 42 files**), `knip`, GitHub Actions (`ci.yml` on Node 22 + `ios-build.yml`) |
 
 ---
 
 ## Documentation & Legal
 
-- **[User Guide](./docs/user-guide.md)** · **[Installation Guide](./docs/instalation.md)** · **[FAQ](./docs/faq.md)**
-- **[Definition Document (v7 PDF)](./ACADEMIC-OS_DEFINITION_DOCUMENT_v7_with_diagram.pdf)** · **[Changelog](./CHANGELOG.md)**
+- **[Changelog (`v1.0.0` → `v7.15.2`)](./CHANGELOG.md)** · **[User Guide](./docs/user-guide.md)** · **[Installation Guide](./docs/instalation.md)** · **[FAQ](./docs/faq.md)**
+- **[Definition Document (v7 PDF)](./ACADEMIC-OS_DEFINITION_DOCUMENT_v7_with_diagram.pdf)**
 - **[License (Proprietary — Personal Use of Compiled Releases)](./LICENCE)** · **[Privacy Policy](./PRIVACY.md)** · **[Terms of Use](./TERMS.md)**
 
 ---

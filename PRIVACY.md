@@ -2,7 +2,7 @@
 
 **Last updated:** February 13, 2026
 
-Academic OS ("we," "our," or "us") is an open-source academic performance tracking tool developed by Sipho Zuma. This Privacy Policy explains how our application collects, uses, and protects your information when you use our web, mobile, and desktop applications (collectively, the "Service").
+Academic OS ("we," "our," or "us") is a proprietary, local-first academic performance tracking tool developed by Sipho Zuma. This Privacy Policy explains how our application collects, uses, and protects your information when you use our web, mobile, and desktop applications (collectively, the "Service").
 
 ## 1. Information We Collect
 

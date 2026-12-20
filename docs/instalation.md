@@ -1,6 +1,6 @@
 # Academic OS Installation Guide
 
-This guide provides step-by-step instructions for installing Academic OS (v6.0.2+) on your computer or mobile device.
+This guide provides step-by-step instructions for installing Academic OS public binary releases (available through `v7.4.0`) on your computer or mobile device. See the [CHANGELOG](../CHANGELOG.md) for active codebase milestones through `v7.15.2`.
 
 ## System Requirements
 
@@ -21,7 +21,7 @@ All installation files can be found on our GitHub Releases page.
 
 ## 🖥️ Windows Installation (Desktop)
 
-1.  Download the **`Academic-OS.exe`** file from the latest release.
+1.  Download the **`Academic.OS.exe`** file from the Releases page *(available in `v7.2.1`)*.
 2.  Double-click the downloaded file to run the installer.
 3.  The application will install automatically and launch.
 
@@ -51,9 +51,8 @@ All installation files can be found on our GitHub Releases page.
 ### Option A: Native App (Advanced)
 *Recommended for developers or users familiar with sideloading.*
 
-1.  Download the **`AcademicOS.app`** (inside the zip file) from the release page.
-2.  **Extract** the zip file.
-3.  Install the `.app` using a sideloading tool (e.g., AltStore, SideStore, or Xcode if you have a Mac).
+1.  Download **`AcademicOS.ipa`** from the Releases page *(available in `v7.2.1`)*, or use Option B (Web App) below.
+2.  Sideload **`AcademicOS.ipa`** directly using a sideloading tool (e.g., AltStore, SideStore, or Sideloadly).
     * *Note: You may need to enable "Developer Mode" in your iPhone Settings under Privacy & Security.*
 
 ### Option B: Web App (Easiest)
