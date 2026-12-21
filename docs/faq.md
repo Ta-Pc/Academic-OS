@@ -36,8 +36,14 @@ No. Academic OS is designed as a **single-user, personal tool**. All data and fe
 *   **Local First:** By default, all data is stored locally on your device in a secure SQLite database.
 *   **Cloud Sync (Optional):** You can opt-in to **Cloud Sync** to backup your data to your personal Google Drive. This data remains private to you and is not accessible by us or anyone else.
 
-#### Can Academic OS automatically import my grades from my university's website?
-No. To ensure your privacy and stability, Academic OS does not connect to third-party university portals. You can add data manually or use the CSV import feature.
+#### Can Academic OS import my grades from ClickUP / my university LMS?
+Yes — without giving us your university login. Academic OS never connects directly to third-party portals, keeping your credentials private. Instead, copy-paste your gradebook table into **Settings → Import/Export Assessments → Paste from ClickUP / LMS** (zero API key required), upload a CSV template, or optionally use the AI PDF Parser with your own Gemini API key.
+
+#### Do I need a Gemini API key to use Academic OS?
+No. Core features — Grade Tracking, What-If Simulation, ClickUP Paste Import, Cross-Year Calendars, Credits Report, and the Focus Timer / Study Pacer — work 100% locally with **no API key**. A free Bring-Your-Own-Key (BYOK) Gemini API key is only needed for AI Advisor chat, AI Calendar PDF/text extraction, and AI PDF assessment parsing. The key stays locally on your device and connects directly to Google over HTTPS.
+
+#### Does Academic OS support cross-year academic calendars (e.g., 2026–2027)?
+Yes. In **Settings → Academic Calendar → Add Year**, choose **Cross-Year (`2026–2027`, Sep–Aug)** or a **Single Year (`Jan–Dec`)**, then configure semesters, quarters, and recess/exam breaks.
 
 #### How do I move my data to a new computer or phone?
 You have two options:
@@ -53,9 +59,13 @@ If you have **Cloud Sync** enabled, your data is safe in your Google Drive and c
 
 ## Modules and Assessments
 
+#### How do I sign out of Google Drive (or switch accounts on a shared computer)?
+Click **`Sign Out`** from the top-bar sync popover, **Settings → Cloud Backup & Sync**, **Settings → Profile & Degree → Account & Session**, or the mobile drawer footer. Signing out keeps your local data intact on the device; on a shared computer, choose **`Sign Out & Erase Device`** to run the backup-first reset wizard.
+
 #### What's the best way to get my course data into the app?
-1.  **Manual Entry:** Use the "Add Module" button for quick setup.
-2.  **CSV Import:** Use the Import Wizard (in Settings) to load data from a spreadsheet. This is ideal for bulk importing past marks.
+1.  **Zero-Key Paste from ClickUP / LMS:** Copy-paste your gradebook table directly in **Settings → Import/Export Assessments** (supports `70.01%`, `0/50` fractions, `Non-graded`, and `Sick Test` rows).
+2.  **CSV Import:** Download the template and bulk import from Excel/Sheets.
+3.  **Manual Entry:** Use **`+` → Create Assessment** (supports raw `obtained / total` scores like `35 / 50`).
 
 #### I dropped a course. Should I Archive it or Delete it?
 **We strongly recommend you Archive it.**
@@ -88,6 +98,6 @@ Tiles are the widgets on your Module Details page. You can customize them:
 This is the **Windows Defender SmartScreen**. It often flags new software. Click **"More info,"** and then click the **"Run anyway"** button to proceed.
 
 #### I want to start over completely. How do I do that?
-Go to **Settings > Danger Zone > Reset Application**.
-*   **Warning:** This will delete **ALL** local data.
-*   If Cloud Sync is on, you may also need to delete your remote backup (an option is provided in the Cloud Settings) to prevent it from re-syncing.
+Go to **Settings → Full Backup & App Reset** (or **Profile & Degree → Sign Out & Erase Device**).
+*   A two-step safety wizard asks you to download a backup first before confirming permanent erasure.
+*   If Cloud Sync is enabled, you can also clear/reset your remote backup in **Settings → Cloud Backup & Sync** to prevent old data from re-syncing.

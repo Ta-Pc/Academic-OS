@@ -1,6 +1,6 @@
 # Privacy Policy for Academic OS
 
-**Last updated:** February 13, 2026
+**Last updated:** December 21, 2026
 
 Academic OS ("we," "our," or "us") is a proprietary, local-first academic performance tracking tool developed by Sipho Zuma. This Privacy Policy explains how our application collects, uses, and protects your information when you use our web, mobile, and desktop applications (collectively, the "Service").
 
@@ -12,8 +12,11 @@ Academic OS uses Google OAuth 2.0 to authenticate you and access your Google Dri
 
 **We do not view, scrape, or store your personal Google Drive files unrelated to Academic OS.**
 
-### B. Local Data
-Your academic data (grades, modules, tasks) is stored locally on your device using SQLite (WASM) and synchronized strictly to your own personal Google Drive.
+### B. Local Data & Session Storage
+Your academic data (grades, modules, tasks) is stored locally on your device using SQLite (WASM on web/desktop, native SQLite on Android/iOS) and synchronized strictly to your own personal Google Drive. On web browsers, your short-lived Google OAuth access token is kept only in memory and tab-scoped `sessionStorage` so active sessions survive reloads and Restore Data flows — it is **never** written to `localStorage`, SQLite, or cloud backups. Signing out clears the local session and attempts best-effort Google token revocation.
+
+### C. Optional AI Features (Bring Your Own Key)
+AI features (AI Advisor, AI Calendar Setup, AI PDF Assessment Parser) are strictly optional. If you choose to configure a personal Google Gemini API key, it is stored locally on your device and sent directly to Google's Gemini API over HTTPS — never to developer-operated servers. Core features (including Grade Tracking, What-If Simulation, ClickUP Paste Import, and Focus Timer) work 100% locally with no API key.
 
 ## 2. How We Use Your Information
 We use the information we collect solely to:

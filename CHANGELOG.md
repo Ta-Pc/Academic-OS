@@ -8,6 +8,26 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ---
 
+## [7.15.2+ Unreleased Web & UX Overhaul] - 2026-12-21
+
+### Added
+- **ClickUP-Native Grade Semantics (Migration `047_clickup_assessment_semantics`):** Raw fractional score entry (`obtainedScore / maxScore`, e.g., `35/50` → `70.00%`), `Ongoing / Non-graded` toggle (for attendance items without urgent priority noise), and `Conditional / Sick Test` exclusion from coursework caps and unwritten What-If projections.
+- **Zero-Key `Paste from ClickUP / LMS` Importer:** Pure client-side parser and editable preview table supporting ClickUP/Blackboard Ultra gradebooks (`70.01%`, `0/50`, `Ongoing / Not graded`, `DD/MM/YYYY`, `YYYY-MM-DD`, `DD MMM YYYY`) with zero API key required.
+- **Cross-Year Academic Calendars (`2026–2027`):** Full support for academic years spanning two calendar years (e.g., Sep–Aug), term breaks with live active-teaching-week calculation, and improved `TermSelector` year badges.
+- **Unified `.xlsx` + `.csv` Export & Quick Lecture Notes:** Column-selectable Excel and CSV export across Module, Assessments, and Settings views, plus quick timestamped Lecture Note / Announcement capture into module notes.
+- **Profile, Degree & Credits Report Wiring:** Editable Surname, `EMPLID`, Degree/Program, Campus, Email, Phone, and Avatar/Initials in **Settings → Profile & Degree** feeding directly into the printable Credits Report.
+- **System Definition Document `v7.15+`:** Expanded from 17 to **35 pages** with **8 publication-grade vector diagrams** (4-Layer Architecture, Master + Subsystem A/B UML Use Cases, Core & Extension ERDs through Migration `047`, Hybrid OAuth + HLC Sync Sequence, and MCP `SAVEPOINT` + Focus Timer State Machine).
+- **High-Signal Automated Tests:** Expanded suite to **50 test files / 401 Vitest cases**, including `clickUpParser`, `QuickCreateFlow`, `ManualSessionModal`, `SheetLayoutContract`, `syncStore`, `TokenSessionManager`, and deterministic clock pinning in `ModuleCalculator.test.ts`.
+
+### Changed & Fixed
+- **Unified Grade Math & Calm Urgency:** Eliminated conflicting averages across Dashboard, Module Header (`CW Avg` / `Banked`), `Academic Summary` (credit-weighted GPA & standing derived from coursework average), `CategoryBalance`, and `AssessmentOutcomes` (`All Years` union); downgraded red `Do Now` urgency for `0%`-weight / far-future items.
+- **Focus Launcher & StudyHub UX:** Made `QuickCreateFlow` Light/Dark theme-native, removed the duplicate `Log Past Time` tab in favor of a prefilled handoff to `ManualSessionModal`, replaced unbounded module/target grids with searchable `<Sheet>` pickers (plus `Switch Module` sheet on `StudyHubPage` when `> 4` modules exist), added a sticky bottom launch bar, fixed nested-button accessibility on Saved Loops, and added a floating Mini Focus Timer pill.
+- **Mobile `dvh` Sheet Contract:** Anchored `Sheet.tsx` `<Drawer.Content>` and all 22 affected sheets/modals to `dvh` ceilings with `flex-1 min-h-0` layouts, eliminating iOS Chrome/Safari top clipping and bottom dead whitespace; fixed mobile header, bottom nav, Notifications drawer width, opaque `DatePicker` with Month/Year dropdowns, and stacked mobile Settings.
+- **Google OAuth Session & Sign Out Overhaul:** Eliminated the premature `10s` OAuth timeout, fixed the async ciphertext overwrite 401 bug after Restore Data by storing short-lived web tokens strictly in tab-scoped `sessionStorage`, added global 401 expiry + `Sign in again` popover CTA, and added resilient `TokenSessionManager.signOut()` across the sync popover, Cloud Sync tab, Profile & Degree (`Account & Session`), and mobile drawer.
+- **First-Time AI Experience:** Added clickable read-only demo prompts, `Use What-If Simulator (No Key Needed)` CTA, unified 5-step `Need Help?` guide, portal-centered `AI Calendar Setup` with `Paste Calendar Text` and `2026–2027` wording, and empty-key inline validation.
+
+---
+
 ## [7.15.2] - 2026-11-24
 
 ### Changed

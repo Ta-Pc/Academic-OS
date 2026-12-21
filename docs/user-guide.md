@@ -8,8 +8,10 @@ Welcome to Academic OS! This guide will walk you through everything you need to 
 - [Setting Up Your Academic Year](#setting-up-your-academic-year)
 - [Managing Modules (Courses)](#managing-modules-courses)
 - [Managing Assessments (Grades & Tasks)](#managing-assessments-grades--tasks)
+- [Importing from ClickUP / LMS & Exporting](#importing-from-clickup--lms--exporting)
+- [Focus Launcher, Study Pacer & Manual Logging](#focus-launcher-study-pacer--manual-logging)
 - [Customizing Your Views](#customizing-your-views)
-- [Settings & Cloud Sync](#settings--cloud-sync)
+- [Profile, Credits Report, Cloud Sync & Sign Out](#settings--cloud-sync)
 
 ---
 
@@ -38,9 +40,9 @@ The Dashboard gives you a high-level view of your current academic term.
 ## Setting Up Your Academic Year
 When you first land on the Dashboard, it will look empty. This is normal!
 
-1.  **Add an Academic Year:** Click the **"Add Academic Year"** button (or the large "+ Year" ghost row).
-2.  **Select Year:** Choose the current calendar year (e.g., 2026).
-3.  **Automatic Term Generation:** The system will automatically generate standard terms (e.g., Quarter 1-4 or Semester 1-2) for you. You can edit these dates later in **Settings > Calendar**.
+1.  **Add an Academic Year:** Click the **"Add Academic Year"** button (or go to **Settings → Academic Calendar → Add Year**).
+2.  **Select Cycle Type:** Choose a **Single Year** (e.g., `2026 · Jan–Dec`) or a **Cross-Year** cycle (e.g., `2026–2027 · Sep–Aug`).
+3.  **Automatic Term Generation & Breaks:** The system generates standard semesters/quarters automatically. You can customize dates and add **Recess / Exam Periods / Public Holidays** (with live active-teaching-week calculations) inside **Settings → Academic Calendar**.
 
 ---
 
@@ -64,13 +66,37 @@ Click on any Module Tile to open the **Module Details Page**.
 ## Managing Assessments (Grades & Tasks)
 
 #### Adding an Assessment
-1.  From the Module Page or Dashboard, click **"Add Assessment"**.
-2.  **Details:** Enter the Name, Type (Quiz, Assignment, Exam), Weight (%), and Due Date.
-3.  **Result:** You can leave the result empty for upcoming tasks, or enter it immediately for past work.
+1.  From the Module Page, Assessments page, or `+` button, click **"Add Assessment"**.
+2.  **Details:** Enter the Name, Parent Module, Type (`Quiz`, `Semester Test`, `Practical`, `Sick Test`, etc.), Weight (%), and Due Date.
+3.  **Raw Fractional Marks or Decimal Percentages:** Enter either a decimal percentage (e.g., `70.01%`) or a raw score (`35 / 50`), which auto-computes `70.00%` while preserving your original score tooltip.
+4.  **ClickUP-Friendly Flags:**
+    *   **Ongoing / Non-graded:** Ideal for `Attendance` (`0%` weight, optional `TBC` due date, excluded from averages and urgent alerts).
+    *   **Conditional / Sick Test:** Prevents unwritten optional tests from inflating coursework weights or distorting What-If projections.
 
-#### Tracking Performance
-*   **Grading:** Open an assessment and enter your percentage.
-*   **Live Updates:** Your Module Average and Term Stats recalculate *instantly* as you type.
+#### Tracking Performance & Inline Editing
+*   **Inline Quick-Edit:** On the global **Assessments** view (defaulted to **Any Date**), update **Status** (`Upcoming`, `Overdue`, `Graded`, `Missed`, etc.) or **Result (%)** straight from the table row.
+*   **Clear Grade Labels:** Module headers distinguish **Coursework Average (`CW Avg`)** from **Banked Points (of 100%)**, and the **What-If Exam Simulator** models pass/distinction targets non-destructively.
+
+---
+
+## Importing from ClickUP / LMS & Exporting
+
+#### Zero-Key Paste from ClickUP / LMS
+1.  Open **Settings → Import/Export Assessments → ClickUP Paste & AI Parser**.
+2.  Select the **`Paste from ClickUP / LMS`** tab (no API key required!).
+3.  Copy-paste your gradebook table directly from ClickUP / Blackboard Ultra (handles decimal `%`, `0/50` fractions, `Ongoing / Not graded`, and sick tests automatically).
+4.  Review/edit weights and dates in the live preview table and import in bulk.
+
+#### Unified Excel (`.xlsx`) & CSV Export
+*   From any **Module**, **Assessments**, or **Settings → Import/Export Assessments**, open the export modal, choose **Excel (`.xlsx` with live formulas)** or **CSV (`.csv`)**, toggle the columns you want (`Status`, `Type`, `Weight`, `Grade`, etc.), and download.
+
+---
+
+## Focus Launcher, Study Pacer & Manual Logging
+
+*   **Start Focus Session (Light & Dark Mode Native):** Open via **Study Pacer → Quick Focus** or the `+` button. Pick your **Module** and **Working on** target using fast searchable sheets, choose a compact **Study Type** chip, enter an optional **Session Goal**, select **Stopwatch** or a **Focus Protocol** (`25m Sprint`, `90m Deep Study`, `120m Exam Sim`, **Smart Pomodoro**, or Saved Loops), and tap the sticky bottom launch button.
+*   **Floating Mini-Timer:** Minimize an active session on mobile or desktop to keep a compact pill (`Pause` / `Restore`) hovering cleanly above navigation.
+*   **Log Past Time (Unified):** Click **`Log past time`** from the launcher or **`+ Log Study Time`** on **Study Pacer** to open the prefilled **Log Study Session** sheet (supports linked assessments/tasks, distraction clamping, and local date preservation).
 
 ---
 
@@ -88,13 +114,16 @@ Personalize your Module pages with custom metrics.
 
 ## Settings & Cloud Sync
 
-#### Cloud Sync & Backup
-Prevent data loss by enabling Cloud Sync.
-1.  Go to **Settings > Cloud Sync**.
-2.  **Sign In:** Connect your Google Account.
-3.  **Sync:** Your data will be securely backed up to your personal Google Drive and synced across all your devices.
+#### Profile, Degree & Credits Report
+*   Open **Settings → Profile & Degree** to edit your Name, Surname, Student Number (`EMPLID`), Degree/Program, University, Campus, Specialization, Email/Phone, and Avatar/Initials — these automatically populate your printable **Credits Report**.
 
-#### Importing Data
-If you have data from a previous export:
-*   Go to **Settings > Data Management**.
-*   Select **"Import from Backup"** to restore a JSON file.
+#### Cloud Sync & Sign Out
+1.  Go to **Settings → Cloud Backup & Sync** and sign in with Google to synchronize across devices via your own Google Drive.
+2.  **Sign Out anytime** from:
+    *   The **top-bar sync icon** popover (`Sign Out`),
+    *   **Settings → Cloud Backup & Sync** (`Sign Out` / `Sign Out & Dismiss` if expired),
+    *   **Settings → Profile & Degree → Account & Session** (`Sign Out of Google` keeps local data; `Sign Out & Erase Device` resets for shared computers), or
+    *   The **mobile drawer** footer beside `Settings`.
+
+#### Importing / Restoring JSON Backups
+*   Go to **Settings → Full Backup & App Reset** to export or restore a full `.json` backup.
