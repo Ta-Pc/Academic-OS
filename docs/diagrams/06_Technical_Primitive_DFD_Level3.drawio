@@ -1,0 +1,472 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="31.7.0">
+  <diagram name="06 Technical Primitive DFD L3" id="diag-1">
+    <mxGraphModel dx="2860" dy="1740" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2860" pageHeight="1740" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="v2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1F3864;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="0" y="0" width="2860" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="v3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2E75B6;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="0" y="74" width="2860" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="v4" value="&lt;b style='font-size:21px;color:#FFFFFF;'&gt;06  ACADEMIC-OS — Technical Primitive DFDs (Level 3 · INF 271 Ch 4)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:12px;color:#DCE6F2;'&gt;Strict UP 2-Column Layout (MANUAL ACTION [PSA: None] EMPTY vs AUTOMATED ACTION) · Mandatory Tech Prefixes · Open-Ended Stores · Red ALT Loops&lt;/span&gt;" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Helvetica;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="32" y="10" width="2580" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="v5" value="&lt;b&gt;CH 4 · DFD L3&lt;/b&gt;" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#2E75B6;strokeColor=#9BC2E6;strokeWidth=1;fontColor=#FFFFFF;fontFamily=Helvetica;fontSize=12;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="2630" y="20" width="198" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="v6" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;strokeWidth=2.2;" parent="1" vertex="1">
+          <mxGeometry x="30" y="100" width="1380" height="1470" as="geometry" />
+        </mxCell>
+        <mxCell id="v7" value="&lt;b style='font-size:13px;color:#FFFFFF;'&gt;PANEL A — UC 3.1 Import ClickUP Table &amp;amp; Update Assessment  (Steps 3.1.1–3.1.8)&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2E7D32;strokeColor=#2E7D32;align=left;spacingLeft=14;verticalAlign=middle;fontFamily=Helvetica;" parent="1" vertex="1">
+          <mxGeometry x="30" y="100" width="1380" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="v8" value="&lt;b&gt;EXTERNAL&lt;br/&gt;ACTORS&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E5E7EB;strokeColor=#595959;strokeWidth=1;fontFamily=Helvetica;fontSize=9;fontColor=#1F3864;" parent="1" vertex="1">
+          <mxGeometry x="40" y="136" width="130" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="v9" value="&lt;b style='color:#595959;'&gt;MANUAL ACTION&lt;br/&gt;(PSA: None)&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F3F4F6;strokeColor=#595959;strokeWidth=1;fontFamily=Helvetica;fontSize=9;" parent="1" vertex="1">
+          <mxGeometry x="180" y="136" width="165" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="v10" value="&lt;b style='color:#2E7D32;'&gt;AUTOMATED ACTION  (TS / React / SQLite / MCP)&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EDF7ED;strokeColor=#2E7D32;strokeWidth=1;fontFamily=Helvetica;fontSize=10;" parent="1" vertex="1">
+          <mxGeometry x="345" y="136" width="1055" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="v11" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#CBD5E1;dashed=1;dashPattern=5 4;strokeWidth=1.2;" parent="1" vertex="1">
+          <mxGeometry x="180" y="172" width="165" height="1352" as="geometry" />
+        </mxCell>
+        <mxCell id="v12" value="&lt;font color='#595959' style='font-size:10px;'&gt;&lt;b&gt;&lt;i&gt;Self-Service System&lt;/i&gt;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Zero Manual&lt;br/&gt;PSA Steps&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:8px;'&gt;(Prac 06 Slide 8:&lt;br/&gt;EMPTY left column&lt;br/&gt;when PSA: None)&lt;/span&gt;&lt;/font&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=1;fontFamily=Helvetica;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="192" y="780.4" width="141" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="v13" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;strokeWidth=1;" parent="1" vertex="1">
+          <mxGeometry x="345" y="172" width="1055" height="1352" as="geometry" />
+        </mxCell>
+        <mxCell id="v14" value="&lt;b style='font-size:10px;color:#1F3864;'&gt;Student&lt;br/&gt;(PBA)&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:8px;color:#595959;'&gt;txtClickUpPaste&lt;br/&gt;ddlClickUpModule&lt;br/&gt;gridParsedPreview&lt;br/&gt;btnImportClickUp&lt;/span&gt;&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EDF2F8;strokeColor=#1F3864;strokeWidth=1.8;fontFamily=Helvetica;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="40" y="192" width="130" height="1170" as="geometry" />
+        </mxCell>
+        <mxCell id="v15" value="&lt;b style='color:#2E7D32;font-size:10px;'&gt;3.1.1&lt;/b&gt;  &lt;b&gt;Load Target&lt;br/&gt;Module Offerings&lt;/b&gt;&lt;br/&gt;&lt;font color='#595959' style='font-size:8px;'&gt;(TS/React)&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;strokeWidth=2;fontFamily=Helvetica;fontSize=9;fontColor=#111827;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="600" y="196" width="250" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" value="TS/React: Module Offering Option List" style="rounded=0;html=1;dashed=0;strokeColor=#1F3864;strokeWidth=1.35;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=8;fontColor=#111827;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;" parent="1" edge="1" source="v15">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="725.0" y="348" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v17" value="&lt;b style='color:#2E7D32;font-size:10px;'&gt;3.1.2&lt;/b&gt;  &lt;b&gt;Parse Pasted&lt;br/&gt;ClickUP Rows&lt;/b&gt;&lt;br/&gt;&lt;font color='#595959' style='font-size:8px;'&gt;(TS/React · line.split(&amp;#x27;\t&amp;#x27;))&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;strokeWidth=2;fontFamily=Helvetica;fontSize=9;fontColor=#111827;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="600" y="348" width="250" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" value="TS/React: ParsedClickUpItem Array" style="rounded=0;html=1;dashed=0;strokeColor=#1F3864;strokeWidth=1.35;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=8;fontColor=#111827;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;" parent="1" edge="1" source="v17">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="725.0" y="500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v19" value="&lt;b style='color:#2E7D32;font-size:10px;'&gt;3.1.3&lt;/b&gt;  &lt;b&gt;Infer Assessment&lt;br/&gt;Semantics&lt;/b&gt;&lt;br/&gt;&lt;font color='#595959' style='font-size:8px;'&gt;(TS/React · Mig 047/048)&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;strokeWidth=2;fontFamily=Helvetica;fontSize=9;fontColor=#111827;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="600" y="500" width="250" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="e20" value="TS/React: Typed Item Preview" style="rounded=0;html=1;dashed=0;strokeColor=#1F3864;strokeWidth=1.35;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=8;fontColor=#111827;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;" parent="1" edge="1" source="v19">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="725.0" y="652" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v21" value="&lt;b style='color:#2E7D32;font-size:10px;'&gt;3.1.4&lt;/b&gt;  &lt;b&gt;Apply Inline&lt;br/&gt;Student Edits&lt;/b&gt;&lt;br/&gt;&lt;font color='#595959' style='font-size:8px;'&gt;(TS/React · scoreValidation)&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;strokeWidth=2;fontFamily=Helvetica;fontSize=9;fontColor=#111827;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="600" y="652" width="250" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="e22" value="TS/React: Filtered Included Items" style="rounded=0;html=1;dashed=0;strokeColor=#1F3864;strokeWidth=1.35;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=8;fontColor=#111827;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;" parent="1" edge="1" source="v21">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="725.0" y="804" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v23" value="&lt;b style='color:#2E7D32;font-size:10px;'&gt;3.1.5&lt;/b&gt;  &lt;b&gt;Validate Target&lt;br/&gt;Offering &amp;amp; Mode&lt;/b&gt;&lt;br/&gt;&lt;font color='#595959' style='font-size:8px;'&gt;(TS/React · UUID match)&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;strokeWidth=2;fontFamily=Helvetica;fontSize=9;fontColor=#111827;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="600" y="804" width="250" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="e24" value="TS/React: Resolved Assessment Batch" style="rounded=0;html=1;dashed=0;strokeColor=#1F3864;strokeWidth=1.35;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=8;fontColor=#111827;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;" parent="1" edge="1" source="v23">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="725.0" y="956" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v25" value="&lt;b style='color:#2E7D32;font-size:10px;'&gt;3.1.6&lt;/b&gt;  &lt;b&gt;Persist Assessments&lt;br/&gt;Transaction&lt;/b&gt;&lt;br/&gt;&lt;font color='#595959' style='font-size:8px;'&gt;(SQLite WASM)&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;strokeWidth=2;fontFamily=Helvetica;fontSize=9;fontColor=#111827;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="600" y="956" width="250" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="e26" value="TS/React: Commit Confirmation" style="rounded=0;html=1;dashed=0;strokeColor=#1F3864;strokeWidth=1.35;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=8;fontColor=#111827;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;" parent="1" edge="1" source="v25">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="725.0" y="1108" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v27" value="&lt;b style='color:#2E7D32;font-size:10px;'&gt;3.1.7&lt;/b&gt;  &lt;b&gt;Recompute Scaled&lt;br/&gt;Bucket Standing&lt;/b&gt;&lt;br/&gt;&lt;font color='#595959' style='font-size:8px;'&gt;(TS/React · ModuleCalc)&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;strokeWidth=2;fontFamily=Helvetica;fontSize=9;fontColor=#111827;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="600" y="1108" width="250" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="e28" value="TS/React: Updated Standing DTO" style="rounded=0;html=1;dashed=0;strokeColor=#1F3864;strokeWidth=1.35;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=8;fontColor=#111827;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;" parent="1" edge="1" source="v27">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="725.0" y="1260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v29" value="&lt;b style='color:#2E7D32;font-size:10px;'&gt;3.1.8&lt;/b&gt;  &lt;b&gt;Display Updated&lt;br/&gt;Assessment List&lt;/b&gt;&lt;br/&gt;&lt;font color='#595959' style='font-size:8px;'&gt;(TS/React · UI)&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;strokeWidth=2;fontFamily=Helvetica;fontSize=9;fontColor=#111827;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="600" y="1260" width="250" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="v30" value="&lt;b&gt;D2 (read)&lt;/b&gt;&amp;nbsp;&amp;nbsp;|&amp;nbsp;&amp;nbsp;&lt;b&gt;ModuleOffering | SQLite&lt;/b&gt;&lt;br/&gt;&lt;font color='#595959' style='font-size:9px;'&gt;target offering options&lt;/font&gt;" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=0;right=0;fillColor=#EDF2F8;strokeColor=#1F3864;strokeWidth=2;fontFamily=Helvetica;fontSize=9;fontColor=#111827;align=left;spacingLeft=12;spacingRight=8;" parent="1" vertex="1">
+          <mxGeometry x="1135" y="198" width="250" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="v31" value="&lt;b&gt;D3&lt;/b&gt;&amp;nbsp;&amp;nbsp;|&amp;nbsp;&amp;nbsp;&lt;b&gt;Assessment | SQLite&lt;/b&gt;&lt;br/&gt;&lt;font color='#595959' style='font-size:9px;'&gt;Mig 047/048 + v_assessments_full&lt;/font&gt;" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=0;right=0;fillColor=#EDF7ED;strokeColor=#2E7D32;strokeWidth=2;fontFamily=Helvetica;fontSize=9;fontColor=#111827;align=left;spacingLeft=12;spacingRight=8;" parent="1" vertex="1">
+          <mxGeometry x="1135" y="876" width="250" height="148" as="geometry" />
+        </mxCell>
+        <mxCell id="v32" value="&lt;b&gt;D2 (upd)&lt;/b&gt;&amp;nbsp;&amp;nbsp;|&amp;nbsp;&amp;nbsp;&lt;b&gt;ModuleOffering | SQLite&lt;/b&gt;&lt;br/&gt;&lt;font color='#595959' style='font-size:9px;'&gt;calculated_* read-cache&lt;/font&gt;" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=0;right=0;fillColor=#EDF2F8;strokeColor=#1F3864;strokeWidth=2;fontFamily=Helvetica;fontSize=9;fontColor=#111827;align=left;spacingLeft=12;spacingRight=8;" parent="1" vertex="1">
+          <mxGeometry x="1135" y="1108" width="250" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="v33" value="&lt;b&gt;Invoke UC 3.2&#10;CSV Fallback Handoff&lt;/b&gt;" style="shape=offPageConnector;whiteSpace=wrap;html=1;size=0.28;fillColor=#EBF3FA;strokeColor=#2E75B6;strokeWidth=2;fontFamily=Helvetica;fontSize=10;fontColor=#1F3864;align=center;verticalAlign=top;spacingTop=8;" parent="1" vertex="1">
+          <mxGeometry x="1160" y="752" width="200" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="e34" value="GUI: Importer Open Req" style="rounded=0;html=1;dashed=0;strokeColor=#1F3864;strokeWidth=1.35;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=8;fontColor=#111827;labelBackgroundColor=#FFFFFF;entryX=0.04;entryY=0.5;" parent="1" edge="1" target="v15">
+          <mxGeometry relative="1" as="geometry" x="-0.22">
+            <mxPoint x="170" y="247.0" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e35" value="GUI: Pasted Gradebook Text" style="rounded=0;html=1;dashed=0;strokeColor=#1F3864;strokeWidth=1.35;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=8;fontColor=#111827;labelBackgroundColor=#FFFFFF;entryX=0.04;entryY=0.5;" parent="1" edge="1" target="v17">
+          <mxGeometry relative="1" as="geometry" x="-0.22">
+            <mxPoint x="170" y="371.0" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e36" value="GUI: Inline Mark/Wt Edits" style="rounded=0;html=1;dashed=0;strokeColor=#1F3864;strokeWidth=1.35;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=8;fontColor=#111827;labelBackgroundColor=#FFFFFF;entryX=0.04;entryY=0.5;" parent="1" edge="1" target="v21">
+          <mxGeometry relative="1" as="geometry" x="-0.22">
+            <mxPoint x="170" y="667.0" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e37" value="GUI: Import Toast &amp; Grid" style="rounded=0;html=1;dashed=0;strokeColor=#2E75B6;strokeWidth=1.35;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=8;fontColor=#111827;labelBackgroundColor=#FFFFFF;exitX=0.04;exitY=0.5;" parent="1" edge="1" source="v29">
+          <mxGeometry relative="1" as="geometry" x="0.22">
+            <mxPoint x="170" y="1311.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e38" value="SQL READ: Offerings" style="rounded=0;html=1;dashed=0;strokeColor=#1F3864;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=8;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" target="v15">
+          <mxGeometry relative="1" as="geometry" x="-0.05">
+            <mxPoint x="1135" y="233.0" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e39" value="SQL READ: Existing List" style="rounded=0;html=1;dashed=0;strokeColor=#2E7D32;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=8;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" target="v23">
+          <mxGeometry relative="1" as="geometry" x="-0.15">
+            <mxPoint x="1135" y="900" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="1103" y="900" />
+              <mxPoint x="1103" y="845.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e40" value="SQL INSERT/UPDATE: Rows" style="rounded=0;html=1;dashed=0;strokeColor=#2E7D32;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=8;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="v25">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1135" y="993" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e41" value="SQL READ: CW Rows" style="rounded=0;html=1;dashed=0;strokeColor=#2E7D32;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=8;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" target="v27">
+          <mxGeometry relative="1" as="geometry" x="-0.15">
+            <mxPoint x="1135" y="1012" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="1075" y="1012" />
+              <mxPoint x="1075" y="1127.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e42" value="SQL UPDATE: Cached Grades" style="rounded=0;html=1;dashed=0;strokeColor=#1F3864;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=8;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="v27">
+          <mxGeometry relative="1" as="geometry" x="0.05">
+            <mxPoint x="1135" y="1156" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e43" value="ALT-3: New Module" style="rounded=0;html=1;dashed=1;dashPattern=6 4;strokeColor=#2E75B6;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=8;fontColor=#111827;labelBackgroundColor=#FFFFFF;exitX=0.96;exitY=0.72;entryX=0;entryY=0.5;" parent="1" edge="1" source="v23" target="v33">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e44" value="ALT-1: Empty /&#10;Parse Warning" style="rounded=0;html=1;dashed=1;dashPattern=5 3;strokeColor=#B91C1C;strokeWidth=1.5;endArrow=block;endFill=1;endSize=6;fontFamily=Helvetica;fontSize=7.5;fontColor=#B91C1C;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" target="v17">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="612" y="412" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="393" y="412" />
+              <mxPoint x="393" y="360" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e45" value="ALT-2: 0–100% Wt /&#10;Obtained ≤ Max /&#10;parseRawScore" style="rounded=0;html=1;dashed=1;dashPattern=5 3;strokeColor=#B91C1C;strokeWidth=1.5;endArrow=block;endFill=1;endSize=6;fontFamily=Helvetica;fontSize=7.5;fontColor=#B91C1C;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" target="v21">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="612" y="716" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="379" y="716" />
+              <mxPoint x="379" y="664" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e46" value="ALT-4: Constraint Err&#10;SQL Rollback Toast" style="rounded=0;html=1;dashed=1;dashPattern=5 3;strokeColor=#B91C1C;strokeWidth=1.5;endArrow=block;endFill=1;endSize=6;fontFamily=Helvetica;fontSize=7.5;fontColor=#B91C1C;labelBackgroundColor=#FFFFFF;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="614" y="1013.72" as="sourcePoint" />
+            <mxPoint x="170" y="1013.72" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v47" value="&lt;b&gt;F1/R3/B4 Resolved:&lt;/b&gt; Mig &lt;code&gt;047/048&lt;/code&gt; applied; &lt;code&gt;clickUpParser&lt;/code&gt; preserves empty &lt;code&gt;\t\t&lt;/code&gt; tabs; shared &lt;code&gt;scoreValidation.ts&lt;/code&gt; gates &lt;code&gt;0–100%&lt;/code&gt; weight &amp;amp; &lt;code&gt;obtained ≤ max&lt;/code&gt;." style="rounded=1;arcSize=15;whiteSpace=wrap;html=1;fillColor=#EDF7ED;strokeColor=#2E7D32;strokeWidth=0.9;fontFamily=Helvetica;fontSize=9;fontColor=#111827;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="44" y="1532" width="1352" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="v48" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#8A6D00;strokeWidth=2.2;" parent="1" vertex="1">
+          <mxGeometry x="1450" y="100" width="1380" height="1470" as="geometry" />
+        </mxCell>
+        <mxCell id="v49" value="&lt;b style='font-size:13px;color:#FFFFFF;'&gt;PANEL B — UC 6.3 Stage &amp;amp; Review MCP Database Proposal  (Steps 6.3.1–6.3.9)&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#8A6D00;strokeColor=#8A6D00;align=left;spacingLeft=14;verticalAlign=middle;fontFamily=Helvetica;" parent="1" vertex="1">
+          <mxGeometry x="1450" y="100" width="1380" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="v50" value="&lt;b&gt;EXTERNAL&lt;br/&gt;ACTORS&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E5E7EB;strokeColor=#595959;strokeWidth=1;fontFamily=Helvetica;fontSize=9;fontColor=#1F3864;" parent="1" vertex="1">
+          <mxGeometry x="1460" y="136" width="130" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="v51" value="&lt;b style='color:#595959;'&gt;MANUAL ACTION&lt;br/&gt;(PSA: None)&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F3F4F6;strokeColor=#595959;strokeWidth=1;fontFamily=Helvetica;fontSize=9;" parent="1" vertex="1">
+          <mxGeometry x="1600" y="136" width="165" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="v52" value="&lt;b style='color:#8A6D00;'&gt;AUTOMATED ACTION  (TS / React / SQLite / MCP)&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FDF8E6;strokeColor=#8A6D00;strokeWidth=1;fontFamily=Helvetica;fontSize=10;" parent="1" vertex="1">
+          <mxGeometry x="1765" y="136" width="1055" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="v53" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#CBD5E1;dashed=1;dashPattern=5 4;strokeWidth=1.2;" parent="1" vertex="1">
+          <mxGeometry x="1600" y="172" width="165" height="1352" as="geometry" />
+        </mxCell>
+        <mxCell id="v54" value="&lt;font color='#595959' style='font-size:10px;'&gt;&lt;b&gt;&lt;i&gt;Self-Service System&lt;/i&gt;&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Zero Manual&lt;br/&gt;PSA Steps&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:8px;'&gt;(Prac 06 Slide 8:&lt;br/&gt;EMPTY left column&lt;br/&gt;when PSA: None)&lt;/span&gt;&lt;/font&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=1;fontFamily=Helvetica;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1612" y="469.4" width="141" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="v55" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#8A6D00;strokeWidth=1;" parent="1" vertex="1">
+          <mxGeometry x="1765" y="172" width="1055" height="1352" as="geometry" />
+        </mxCell>
+        <mxCell id="v56" value="&lt;b style='font-size:10px;color:#8A6D00;'&gt;External AI&lt;br/&gt;MCP Client&lt;br/&gt;(PBA)&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:8px;color:#595959;'&gt;propose_&lt;br/&gt;database_change&lt;/span&gt;&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FDF8E6;strokeColor=#8A6D00;strokeWidth=1.8;fontFamily=Helvetica;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1460" y="186" width="130" height="740" as="geometry" />
+        </mxCell>
+        <mxCell id="v57" value="&lt;b style='font-size:10px;color:#1F3864;'&gt;Student&lt;br/&gt;(PBA)&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:8px;color:#595959;'&gt;AiReviewModal&lt;br/&gt;btnApprove&lt;br/&gt;btnDecline&lt;/span&gt;&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EDF2F8;strokeColor=#1F3864;strokeWidth=1.8;fontFamily=Helvetica;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1460" y="992" width="130" height="390" as="geometry" />
+        </mxCell>
+        <mxCell id="v58" value="&lt;b style='color:#8A6D00;font-size:10px;'&gt;6.3.1&lt;/b&gt;  &lt;b&gt;Validate Proposed&lt;br/&gt;SQL Script&lt;/b&gt;&lt;br/&gt;&lt;font color='#595959' style='font-size:8px;'&gt;(TS/MCP · tokenize)&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#8A6D00;strokeWidth=2;fontFamily=Helvetica;fontSize=9;fontColor=#111827;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="2020" y="186" width="250" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="e59" value="TS/MCP: Tokenized Safe SQL Script" style="rounded=0;html=1;dashed=0;strokeColor=#1F3864;strokeWidth=1.35;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=8;fontColor=#111827;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;" parent="1" edge="1" source="v58">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2145.0" y="324" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v60" value="&lt;b style='color:#8A6D00;font-size:10px;'&gt;6.3.2&lt;/b&gt;  &lt;b&gt;Capture Pre-Exec&lt;br/&gt;Snapshot&lt;/b&gt;&lt;br/&gt;&lt;font color='#595959' style='font-size:8px;'&gt;(TS/MCP · getSnapshot)&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#8A6D00;strokeWidth=2;fontFamily=Helvetica;fontSize=9;fontColor=#111827;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="2020" y="324" width="250" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="e61" value="TS/MCP: PreSnapshot Map" style="rounded=0;html=1;dashed=0;strokeColor=#1F3864;strokeWidth=1.35;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=8;fontColor=#111827;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;" parent="1" edge="1" source="v60">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2145.0" y="462" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v62" value="&lt;b style='color:#8A6D00;font-size:10px;'&gt;6.3.3&lt;/b&gt;  &lt;b&gt;Execute Dry-Run&lt;br/&gt;in Savepoint&lt;/b&gt;&lt;br/&gt;&lt;font color='#595959' style='font-size:8px;'&gt;(SQLite SAVEPOINT)&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#8A6D00;strokeWidth=2;fontFamily=Helvetica;fontSize=9;fontColor=#111827;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="2020" y="462" width="250" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="e63" value="SQL SAVEPOINT: dry_run_sp Exec" style="rounded=0;html=1;dashed=0;strokeColor=#1F3864;strokeWidth=1.35;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=8;fontColor=#111827;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;" parent="1" edge="1" source="v62">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2145.0" y="600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v64" value="&lt;b style='color:#8A6D00;font-size:10px;'&gt;6.3.4&lt;/b&gt;  &lt;b&gt;Roll Back Dry-Run&lt;br/&gt;Savepoint&lt;/b&gt;&lt;br/&gt;&lt;font color='#595959' style='font-size:8px;'&gt;(SQLite SAVEPOINT)&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#8A6D00;strokeWidth=2;fontFamily=Helvetica;fontSize=9;fontColor=#111827;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="2020" y="600" width="250" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="e65" value="SQL SAVEPOINT: Clean Live DB" style="rounded=0;html=1;dashed=0;strokeColor=#1F3864;strokeWidth=1.35;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=8;fontColor=#111827;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;" parent="1" edge="1" source="v64">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2145.0" y="738" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v66" value="&lt;b style='color:#8A6D00;font-size:10px;'&gt;6.3.5&lt;/b&gt;  &lt;b&gt;Compute Structured&lt;br/&gt;Entity Diff&lt;/b&gt;&lt;br/&gt;&lt;font color='#595959' style='font-size:8px;'&gt;(TS/MCP)&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#8A6D00;strokeWidth=2;fontFamily=Helvetica;fontSize=9;fontColor=#111827;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="2020" y="738" width="250" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="e67" value="TS/MCP: DataDiffItem JSON Array" style="rounded=0;html=1;dashed=0;strokeColor=#1F3864;strokeWidth=1.35;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=8;fontColor=#111827;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;" parent="1" edge="1" source="v66">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2145.0" y="876" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v68" value="&lt;b style='color:#8A6D00;font-size:10px;'&gt;6.3.6&lt;/b&gt;  &lt;b&gt;Stage Pending&lt;br/&gt;Migration Row&lt;/b&gt;&lt;br/&gt;&lt;font color='#595959' style='font-size:8px;'&gt;(SQLite · mcp-server)&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#8A6D00;strokeWidth=2;fontFamily=Helvetica;fontSize=9;fontColor=#111827;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="2020" y="876" width="250" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="e69" value="TS/React: Pending Row Trigger" style="rounded=0;html=1;dashed=0;strokeColor=#1F3864;strokeWidth=1.35;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=8;fontColor=#111827;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;" parent="1" edge="1" source="v68">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2145.0" y="1014" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v70" value="&lt;b style='color:#8A6D00;font-size:10px;'&gt;6.3.7&lt;/b&gt;  &lt;b&gt;Present Proposal&lt;br/&gt;for Review&lt;/b&gt;&lt;br/&gt;&lt;font color='#595959' style='font-size:8px;'&gt;(TS/React · AiReviewModal)&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#8A6D00;strokeWidth=2;fontFamily=Helvetica;fontSize=9;fontColor=#111827;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="2020" y="1014" width="250" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="e71" value="GUI: Opened Diff &amp; SQL Tabs" style="rounded=0;html=1;dashed=0;strokeColor=#1F3864;strokeWidth=1.35;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=8;fontColor=#111827;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;" parent="1" edge="1" source="v70">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2145.0" y="1152" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v72" value="&lt;b style='color:#8A6D00;font-size:10px;'&gt;6.3.8&lt;/b&gt;  &lt;b&gt;Execute Student&lt;br/&gt;Approval Decision&lt;/b&gt;&lt;br/&gt;&lt;font color='#595959' style='font-size:8px;'&gt;(SQLite UnitOfWork)&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#8A6D00;strokeWidth=2;fontFamily=Helvetica;fontSize=9;fontColor=#111827;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="2020" y="1152" width="250" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="e73" value="TS/React: Affected Entity List" style="rounded=0;html=1;dashed=0;strokeColor=#1F3864;strokeWidth=1.35;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=8;fontColor=#111827;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;" parent="1" edge="1" source="v72">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2145.0" y="1290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v74" value="&lt;b style='color:#8A6D00;font-size:10px;'&gt;6.3.9&lt;/b&gt;  &lt;b&gt;Broadcast Entity&lt;br/&gt;Invalidation&lt;/b&gt;&lt;br/&gt;&lt;font color='#595959' style='font-size:8px;'&gt;(TS/React · Bus)&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#8A6D00;strokeWidth=2;fontFamily=Helvetica;fontSize=9;fontColor=#111827;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="2020" y="1290" width="250" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="v75" value="&lt;b&gt;D2–D5 (pre)&lt;/b&gt;&amp;nbsp;&amp;nbsp;|&amp;nbsp;&amp;nbsp;&lt;b&gt;Live Academic Tables | SQLite&lt;/b&gt;&lt;br/&gt;&lt;font color='#595959' style='font-size:9px;'&gt;snapshot excl. PendingAiMigrations&lt;/font&gt;" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=0;right=0;fillColor=#E8F6F8;strokeColor=#0E7490;strokeWidth=2;fontFamily=Helvetica;fontSize=9;fontColor=#111827;align=left;spacingLeft=12;spacingRight=8;" parent="1" vertex="1">
+          <mxGeometry x="2555" y="322" width="250" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="v76" value="&lt;b&gt;D2–D5 (sp)&lt;/b&gt;&amp;nbsp;&amp;nbsp;|&amp;nbsp;&amp;nbsp;&lt;b&gt;Live Tables · dry_run_sp&lt;/b&gt;&lt;br/&gt;&lt;font color='#595959' style='font-size:9px;'&gt;isolated savepoint + ROLLBACK TO&lt;/font&gt;" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=0;right=0;fillColor=#E8F6F8;strokeColor=#0E7490;strokeWidth=2;fontFamily=Helvetica;fontSize=9;fontColor=#111827;align=left;spacingLeft=12;spacingRight=8;" parent="1" vertex="1">
+          <mxGeometry x="2555" y="472" width="250" height="188" as="geometry" />
+        </mxCell>
+        <mxCell id="v77" value="&lt;b&gt;D6&lt;/b&gt;&amp;nbsp;&amp;nbsp;|&amp;nbsp;&amp;nbsp;&lt;b&gt;PendingAiMigrations | SQLite&lt;/b&gt;&lt;br/&gt;&lt;font color='#595959' style='font-size:9px;'&gt;PENDING → ACCEPTED / REJECTED&lt;/font&gt;" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=0;right=0;fillColor=#FDF8E6;strokeColor=#8A6D00;strokeWidth=2;fontFamily=Helvetica;fontSize=9;fontColor=#111827;align=left;spacingLeft=12;spacingRight=8;" parent="1" vertex="1">
+          <mxGeometry x="2555" y="876" width="250" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="v78" value="&lt;b&gt;D2–D5 (live)&lt;/b&gt;&amp;nbsp;&amp;nbsp;|&amp;nbsp;&amp;nbsp;&lt;b&gt;Live Academic Tables | SQLite&lt;/b&gt;&lt;br/&gt;&lt;font color='#595959' style='font-size:9px;'&gt;atomic approve commit / rollback&lt;/font&gt;" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=0;right=0;fillColor=#E8F6F8;strokeColor=#0E7490;strokeWidth=2;fontFamily=Helvetica;fontSize=9;fontColor=#111827;align=left;spacingLeft=12;spacingRight=8;" parent="1" vertex="1">
+          <mxGeometry x="2555" y="1178" width="250" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="v79" value="&lt;b&gt;Invoke UC 5.3&#10;Refresh Dashboards / BI&lt;/b&gt;" style="shape=offPageConnector;whiteSpace=wrap;html=1;size=0.28;fillColor=#EBF3FA;strokeColor=#2E75B6;strokeWidth=2;fontFamily=Helvetica;fontSize=10;fontColor=#1F3864;align=center;verticalAlign=top;spacingTop=8;" parent="1" vertex="1">
+          <mxGeometry x="2580" y="1298" width="200" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="e80" value="MCP/stdio: Proposal Req JSON" style="rounded=0;html=1;dashed=0;strokeColor=#8A6D00;strokeWidth=1.35;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=8;fontColor=#111827;labelBackgroundColor=#FFFFFF;entryX=0.04;entryY=0.5;" parent="1" edge="1" target="v58">
+          <mxGeometry relative="1" as="geometry" x="-0.22">
+            <mxPoint x="1590" y="209.0" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e81" value="MCP/stdio: Dry-Run Diff JSON" style="rounded=0;html=1;dashed=0;strokeColor=#8A6D00;strokeWidth=1.35;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=8;fontColor=#111827;labelBackgroundColor=#FFFFFF;exitX=0.04;exitY=0.5;" parent="1" edge="1" source="v68">
+          <mxGeometry relative="1" as="geometry" x="0.22">
+            <mxPoint x="1590" y="927.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e82" value="GUI: Diff &amp; SQL Tabs" style="rounded=0;html=1;dashed=0;strokeColor=#2E75B6;strokeWidth=1.35;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=8;fontColor=#111827;labelBackgroundColor=#FFFFFF;exitX=0.04;exitY=0.5;" parent="1" edge="1" source="v70">
+          <mxGeometry relative="1" as="geometry" x="0.22">
+            <mxPoint x="1590" y="1065.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e83" value="GUI: Approve/Decline Click" style="rounded=0;html=1;dashed=0;strokeColor=#1F3864;strokeWidth=1.35;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=8;fontColor=#111827;labelBackgroundColor=#FFFFFF;entryX=0.04;entryY=0.5;" parent="1" edge="1" target="v72">
+          <mxGeometry relative="1" as="geometry" x="-0.22">
+            <mxPoint x="1590" y="1175.0" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e84" value="GUI: Refreshed Views" style="rounded=0;html=1;dashed=0;strokeColor=#2E75B6;strokeWidth=1.35;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=8;fontColor=#111827;labelBackgroundColor=#FFFFFF;exitX=0.04;exitY=0.5;" parent="1" edge="1" source="v74">
+          <mxGeometry relative="1" as="geometry" x="0.22">
+            <mxPoint x="1590" y="1327.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e85" value="SQL READ: All Live Rows" style="rounded=0;html=1;dashed=0;strokeColor=#0E7490;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=8;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" target="v60">
+          <mxGeometry relative="1" as="geometry" x="-0.05">
+            <mxPoint x="2555" y="361.0" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e86" value="SQL SAVEPOINT: dry_run_sp" style="rounded=0;html=1;dashed=0;strokeColor=#0E7490;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=8;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="v62">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2555" y="494" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2529" y="485.0" />
+              <mxPoint x="2529" y="494" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e87" value="SQL READ: PostSnapshot" style="rounded=0;html=1;dashed=0;strokeColor=#0E7490;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=8;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" target="v62">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2555" y="534" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="2529" y="534" />
+              <mxPoint x="2529" y="513.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e88" value="SQL SAVEPOINT: ROLLBACK/REL" style="rounded=0;html=1;dashed=0;strokeColor=#0E7490;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=8;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="v64">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2555" y="637" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e89" value="SQL INSERT: status='PENDING'" style="rounded=0;html=1;dashed=0;strokeColor=#8A6D00;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=8;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="v68">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2555" y="912" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e90" value="SQL READ: Pending Rows" style="rounded=0;html=1;dashed=0;strokeColor=#8A6D00;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=8;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" target="v70">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2555" y="1010" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="2527" y="1010" />
+              <mxPoint x="2527" y="1037.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e91" value="SQL READ: Target Migration Row" style="rounded=0;html=1;dashed=0;strokeColor=#8A6D00;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=8;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" target="v72">
+          <mxGeometry relative="1" as="geometry" x="-0.22">
+            <mxPoint x="2555" y="1034" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="2437" y="1034" />
+              <mxPoint x="2437" y="1165.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e92" value="SQL UPDATE: status='ACCEPTED'" style="rounded=0;html=1;dashed=0;strokeColor=#8A6D00;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=8;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="v72">
+          <mxGeometry relative="1" as="geometry" x="0.25">
+            <mxPoint x="2555" y="1060" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2507" y="1183.0" />
+              <mxPoint x="2507" y="1060" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e93" value="SQL UPDATE: Live UnitOfWork" style="rounded=0;html=1;dashed=0;strokeColor=#0E7490;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=8;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="v72">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2555" y="1215" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e94" value="DataChangedBus" style="rounded=0;html=1;dashed=1;dashPattern=6 4;strokeColor=#2E75B6;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=8;fontColor=#111827;labelBackgroundColor=#FFFFFF;exitX=0.96;exitY=0.72;entryX=0;entryY=0.5;" parent="1" edge="1" source="v74" target="v79">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e95" value="ALT-1: Empty SQL or&#10;BEGIN/COMMIT Blocked" style="rounded=0;html=1;dashed=1;dashPattern=5 3;strokeColor=#B91C1C;strokeWidth=1.5;endArrow=block;endFill=1;endSize=6;fontFamily=Helvetica;fontSize=7.5;fontColor=#B91C1C;labelBackgroundColor=#FFFFFF;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2034" y="243.72" as="sourcePoint" />
+            <mxPoint x="1590" y="243.72" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e96" value="ALT-2: Dry-Run Err&#10;ROLLBACK TO sp" style="rounded=0;html=1;dashed=1;dashPattern=5 3;strokeColor=#B91C1C;strokeWidth=1.5;endArrow=block;endFill=1;endSize=6;fontFamily=Helvetica;fontSize=7.5;fontColor=#B91C1C;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" target="v62">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2032" y="526" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="1807" y="526" />
+              <mxPoint x="1807" y="474" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e97" value="ALT-3 Reject→'REJECTED'&#10;ALT-4 Err→Rollback" style="rounded=0;html=1;dashed=1;dashPattern=5 3;strokeColor=#B91C1C;strokeWidth=1.5;endArrow=block;endFill=1;endSize=6;fontFamily=Helvetica;fontSize=7.5;fontColor=#B91C1C;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" target="v72">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2032" y="1216" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="1803" y="1216" />
+              <mxPoint x="1803" y="1164" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v98" value="&lt;b style='color:#2E7D32;'&gt;F4 &amp;amp; F6 Resolved:&lt;/b&gt; &lt;code&gt;PendingAiMigrationService&lt;/code&gt; locks &lt;code&gt;PENDING&lt;/code&gt; inside &lt;code&gt;UnitOfWork&lt;/code&gt;, uses &lt;code&gt;diff.entityId ?? diff.id&lt;/code&gt;, validates &lt;code&gt;ALLOWED_HLC_STAMP_TABLES&lt;/code&gt; whitelist, +13 entity mappings. Mig &lt;code&gt;049&lt;/code&gt; adds SQL &lt;code&gt;CHECK&lt;/code&gt; on &lt;code&gt;status&lt;/code&gt;." style="rounded=1;arcSize=15;whiteSpace=wrap;html=1;fillColor=#FDF8E6;strokeColor=#8A6D00;strokeWidth=0.9;fontFamily=Helvetica;fontSize=9;fontColor=#111827;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1464" y="1532" width="1352" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="v99" value="" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#F4F7FB;strokeColor=#2E75B6;strokeWidth=1.2;" parent="1" vertex="1">
+          <mxGeometry x="30" y="1594" width="2800" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="v100" value="&lt;b style='color:#1F3864;font-size:12px;'&gt;UP INF 271 Notation Key — Diagram 06 (Technical Primitive DFDs, Level 3)&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Helvetica;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="48" y="1602" width="2764" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="v101" value="&lt;b&gt;PSA: NONE (EMPTY)&lt;/b&gt;" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#595959;strokeColor=none;fontColor=#FFFFFF;fontFamily=Helvetica;fontSize=10;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="48.0" y="1628" width="165" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v102" value="Prac 06 Slide 8: Left MANUAL ACTION column is intentionally EMPTY for self-service systems (+1 mark)." style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontFamily=Helvetica;fontSize=10;fontColor=#111827;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="48.0" y="1654" width="538.8" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="v103" value="&lt;b&gt;TECH PREFIXES&lt;/b&gt;" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#1F3864;strokeColor=none;fontColor=#FFFFFF;fontFamily=Helvetica;fontSize=10;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="600.8" y="1628" width="165" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v104" value="Every flow carries exact prefix: GUI:, TS/React:, MCP/stdio:, TS/MCP:, SQL READ/INSERT/UPDATE/SAVEPOINT:." style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontFamily=Helvetica;fontSize=10;fontColor=#111827;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="600.8" y="1654" width="538.8" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="v105" value="&lt;b&gt;OPEN DATA STORE&lt;/b&gt;" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#0E7490;strokeColor=none;fontColor=#FFFFFF;fontFamily=Helvetica;fontSize=10;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1153.6" y="1628" width="165" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v106" value="Rule 5: Open-ended parallel horizontal lines. SQL READ arrow ALWAYS points away from store into process!" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontFamily=Helvetica;fontSize=10;fontColor=#111827;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1153.6" y="1654" width="538.8" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="v107" value="&lt;b&gt;INVOKE PENTAGON&lt;/b&gt;" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#2E75B6;strokeColor=none;fontColor=#FFFFFF;fontFamily=Helvetica;fontSize=10;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1706.4" y="1628" width="165" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v108" value="Blue pentagon hands off to reused UC. Never wire incoming Invoke directly to outgoing Invoke." style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontFamily=Helvetica;fontSize=10;fontColor=#111827;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1706.4" y="1654" width="538.8" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="v109" value="&lt;b&gt;RED ALT LOOPS&lt;/b&gt;" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#B91C1C;strokeColor=none;fontColor=#FFFFFF;fontFamily=Helvetica;fontSize=10;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="2259.2" y="1628" width="165" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v110" value="Validation, forbidden-keyword blocks, dry-run rollback, decline &amp; transaction rollback recovery paths." style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontFamily=Helvetica;fontSize=10;fontColor=#111827;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="2259.2" y="1654" width="538.8" height="52" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

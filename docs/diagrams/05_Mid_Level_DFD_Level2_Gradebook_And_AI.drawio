@@ -1,0 +1,411 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="31.7.0">
+  <diagram name="05 Mid-Level DFD Level 2" id="diag-1">
+    <mxGraphModel dx="2600" dy="1780" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2600" pageHeight="1780" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="v2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1F3864;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="0" y="0" width="2600" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="v3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2E75B6;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="0" y="74" width="2600" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="v4" value="&lt;b style='font-size:21px;color:#FFFFFF;'&gt;05  ACADEMIC-OS — Mid-Level DFD (Level 2 · INF 271 Ch 4)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:12px;color:#DCE6F2;'&gt;2-Panel Explosion: Subsystem 3. Assessment &amp;amp; Gradebook (3.1–3.4) &amp;amp; Subsystem 6. AI Assistance &amp;amp; MCP Safety Gate (6.1–6.3) · With Invoke Pentagons&lt;/span&gt;" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Helvetica;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="32" y="10" width="2320" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="v5" value="&lt;b&gt;CH 4 · DFD L2&lt;/b&gt;" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#2E75B6;strokeColor=#9BC2E6;strokeWidth=1;fontColor=#FFFFFF;fontFamily=Helvetica;fontSize=12;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="2370" y="20" width="198" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="v6" value="" style="rounded=1;arcSize=2;whiteSpace=wrap;html=1;fillColor=#F4F7FB;strokeColor=#2E7D32;strokeWidth=2;" parent="1" vertex="1">
+          <mxGeometry x="30" y="102" width="2540" height="790" as="geometry" />
+        </mxCell>
+        <mxCell id="v7" value="&lt;b style='font-size:14px;color:#FFFFFF;'&gt;PANEL A — Explosion of Subsystem 3. Assessment &amp; Gradebook (Processes 3.1–3.4)&lt;/b&gt;&amp;nbsp;&amp;nbsp;&lt;span style='font-size:11px;color:#E8F5E9;'&gt;Balanced With Level 1 Diagram 04&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2E7D32;strokeColor=#2E7D32;align=left;spacingLeft=18;verticalAlign=middle;fontFamily=Helvetica;" parent="1" vertex="1">
+          <mxGeometry x="30" y="102" width="2540" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="v8" value="&lt;b style='font-size:13px;color:#1F3864;'&gt;Student&lt;/b&gt;&lt;br/&gt;&lt;span style='color:#595959;font-size:10px;'&gt;(PBA)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EDF2F8;strokeColor=#1F3864;strokeWidth=2;fontFamily=Helvetica;" parent="1" vertex="1">
+          <mxGeometry x="65" y="195" width="165" height="420" as="geometry" />
+        </mxCell>
+        <mxCell id="v9" value="&lt;b style='font-size:11px;color:#B45309;'&gt;Time — Daily&lt;br/&gt;Midnight&lt;/b&gt;&lt;br/&gt;&lt;span style='color:#595959;font-size:9px;'&gt;(PBA · Cron)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#B45309;strokeWidth=2;fontFamily=Helvetica;" parent="1" vertex="1">
+          <mxGeometry x="65" y="675" width="165" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="v10" value="&lt;b style='font-size:12px;color:#B45309;'&gt;Student&lt;br/&gt;Notification&lt;br/&gt;Center&lt;/b&gt;&lt;br/&gt;&lt;span style='color:#595959;font-size:10px;'&gt;(ERA · Sink)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#B45309;strokeWidth=2;fontFamily=Helvetica;" parent="1" vertex="1">
+          <mxGeometry x="2345" y="665" width="190" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="v11" value="&lt;b style='color:#2E7D32;'&gt;3.1 Import ClickUP&lt;br/&gt;Table (3.1a/b)&lt;/b&gt;&lt;br/&gt;&lt;font color='#595959' style='font-size:9px;'&gt;TSV parse · scoreValidation&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;strokeWidth=2.3;fontFamily=Helvetica;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="600" y="175" width="250" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="v12" value="&lt;b style='color:#2E7D32;'&gt;3.2 Import&lt;br/&gt;Assessment CSV&lt;/b&gt;&lt;br/&gt;&lt;font color='#595959' style='font-size:9px;'&gt;CSV/XLSX fallback&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;strokeWidth=2.3;fontFamily=Helvetica;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="600" y="345" width="250" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="v13" value="&lt;b style='color:#2E7D32;'&gt;3.3 Manage&lt;br/&gt;Module Exam&lt;/b&gt;&lt;br/&gt;&lt;font color='#595959' style='font-size:9px;'&gt;Active 0..1 partial UQ&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;strokeWidth=2.3;fontFamily=Helvetica;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="600" y="505" width="250" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="v14" value="&lt;b style='color:#2E7D32;'&gt;3.4 Synchronize&lt;br/&gt;Overdue Assessment&lt;/b&gt;&lt;br/&gt;&lt;font color='#595959' style='font-size:9px;'&gt;Status rollover batch&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;strokeWidth=2.3;fontFamily=Helvetica;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="600" y="675" width="250" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="v15" value="&lt;b&gt;D2&lt;/b&gt;&amp;nbsp;&amp;nbsp;|&amp;nbsp;&amp;nbsp;&lt;b&gt;ModuleOffering | SQLite&lt;/b&gt;&lt;br/&gt;&lt;font color='#595959' style='font-size:9px;'&gt;offering standing &amp;amp; overrides&lt;/font&gt;" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=0;right=0;fillColor=#EDF2F8;strokeColor=#1F3864;strokeWidth=2;fontFamily=Helvetica;fontSize=10;fontColor=#111827;align=left;spacingLeft=12;spacingRight=8;" parent="1" vertex="1">
+          <mxGeometry x="1420" y="175" width="390" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="v16" value="&lt;b&gt;D3&lt;/b&gt;&amp;nbsp;&amp;nbsp;|&amp;nbsp;&amp;nbsp;&lt;b&gt;Assessment | SQLite&lt;/b&gt;&lt;br/&gt;&lt;font color='#595959' style='font-size:9px;'&gt;Mig 047/048 + v_assessments_full&lt;/font&gt;" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=0;right=0;fillColor=#EDF7ED;strokeColor=#2E7D32;strokeWidth=2;fontFamily=Helvetica;fontSize=10;fontColor=#111827;align=left;spacingLeft=12;spacingRight=8;" parent="1" vertex="1">
+          <mxGeometry x="1420" y="325" width="390" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="v17" value="&lt;b&gt;D3&lt;/b&gt;&amp;nbsp;&amp;nbsp;|&amp;nbsp;&amp;nbsp;&lt;b&gt;ModuleExam | SQLite&lt;/b&gt;&lt;br/&gt;&lt;font color='#595959' style='font-size:9px;'&gt;exam dates, venue &amp;amp; results&lt;/font&gt;" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=0;right=0;fillColor=#EDF7ED;strokeColor=#2E7D32;strokeWidth=2;fontFamily=Helvetica;fontSize=10;fontColor=#111827;align=left;spacingLeft=12;spacingRight=8;" parent="1" vertex="1">
+          <mxGeometry x="1420" y="515" width="390" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="v18" value="&lt;b&gt;D1&lt;/b&gt;&amp;nbsp;&amp;nbsp;|&amp;nbsp;&amp;nbsp;&lt;b&gt;Notification | SQLite&lt;/b&gt;&lt;br/&gt;&lt;font color='#595959' style='font-size:9px;'&gt;overdue &amp;amp; reminder queue&lt;/font&gt;" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=0;right=0;fillColor=#EBF3FA;strokeColor=#2E75B6;strokeWidth=2;fontFamily=Helvetica;fontSize=10;fontColor=#111827;align=left;spacingLeft=12;spacingRight=8;" parent="1" vertex="1">
+          <mxGeometry x="1420" y="695" width="390" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="v19" value="&lt;b&gt;Invoke UC 2.4&#10;Manage Module Offering&lt;/b&gt;" style="shape=offPageConnector;whiteSpace=wrap;html=1;size=0.28;fillColor=#EBF3FA;strokeColor=#2E75B6;strokeWidth=2;fontFamily=Helvetica;fontSize=10;fontColor=#1F3864;align=center;verticalAlign=top;spacingTop=8;" parent="1" vertex="1">
+          <mxGeometry x="1950" y="175" width="220" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="v20" value="&lt;b&gt;Invoke UC 3.2&#10;CSV Fallback Handoff&lt;/b&gt;" style="shape=offPageConnector;whiteSpace=wrap;html=1;size=0.28;fillColor=#EBF3FA;strokeColor=#2E75B6;strokeWidth=2;fontFamily=Helvetica;fontSize=10;fontColor=#1F3864;align=center;verticalAlign=top;spacingTop=8;" parent="1" vertex="1">
+          <mxGeometry x="1950" y="325" width="220" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="v21" value="&lt;b&gt;Invoke UC 5.3&#10;Refresh Standing / Report&lt;/b&gt;" style="shape=offPageConnector;whiteSpace=wrap;html=1;size=0.28;fillColor=#EBF3FA;strokeColor=#2E75B6;strokeWidth=2;fontFamily=Helvetica;fontSize=10;fontColor=#1F3864;align=center;verticalAlign=top;spacingTop=8;" parent="1" vertex="1">
+          <mxGeometry x="1950" y="515" width="220" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="e22" value="ClickUP Gradebook Text" style="rounded=0;html=1;dashed=0;strokeColor=#1F3864;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=10;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" target="v11">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="230" y="215" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e23" value="Parsed Assessment Preview &amp; Standing" style="rounded=0;html=1;dashed=0;strokeColor=#2E75B6;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=10;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="v11">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="230" y="262" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e24" value="CSV Assessment File" style="rounded=0;html=1;dashed=0;strokeColor=#1F3864;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=10;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" target="v12">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="230" y="385" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e25" value="CSV Import Result Summary" style="rounded=0;html=1;dashed=0;strokeColor=#2E75B6;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=10;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="v12">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="230" y="428" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e26" value="Exam Schedule &amp; Result Input" style="rounded=0;html=1;dashed=0;strokeColor=#1F3864;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=10;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" target="v13">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="230" y="545" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e27" value="Assessment &amp; Exam Schedule" style="rounded=0;html=1;dashed=0;strokeColor=#2E75B6;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=10;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="v13">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="230" y="588" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e28" value="Midnight Rollover Trigger" style="rounded=0;html=1;dashed=0;strokeColor=#B45309;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=10;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" target="v14">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="230" y="740" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e29" value="ModuleOffering Rows (READ)" style="rounded=0;html=1;dashed=0;strokeColor=#1F3864;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=9;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" target="v11">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1420" y="200" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e30" value="Cached Grades (UPDATE)" style="rounded=0;html=1;dashed=0;strokeColor=#1F3864;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=9;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="v11">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1420" y="232" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e31" value="Assessment Batch (INSERT/UPDATE)" style="rounded=0;html=1;dashed=0;strokeColor=#2E7D32;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=9;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="v11">
+          <mxGeometry relative="1" as="geometry" x="0.25">
+            <mxPoint x="1420" y="342" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1080" y="275" />
+              <mxPoint x="1080" y="342" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e32" value="CSV Assessment Rows (INSERT)" style="rounded=0;html=1;dashed=0;strokeColor=#2E7D32;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=9;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="v12">
+          <mxGeometry relative="1" as="geometry" x="-0.28">
+            <mxPoint x="1420" y="366" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e33" value="Existing Assessments (READ)" style="rounded=0;html=1;dashed=0;strokeColor=#2E7D32;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=9;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" target="v12">
+          <mxGeometry relative="1" as="geometry" x="-0.42">
+            <mxPoint x="1420" y="392" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="1140" y="392" />
+              <mxPoint x="1140" y="412" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e34" value="ModuleExam Row (INSERT/UPDATE)" style="rounded=0;html=1;dashed=0;strokeColor=#2E7D32;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=9;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="v13">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1420" y="550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e35" value="Existing Exam Row (READ)" style="rounded=0;html=1;dashed=0;strokeColor=#2E7D32;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=9;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" target="v13">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1420" y="578" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e36" value="Due &amp; Upcoming Rows (READ)" style="rounded=0;html=1;dashed=0;strokeColor=#2E7D32;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=9;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" target="v14">
+          <mxGeometry relative="1" as="geometry" x="0.28">
+            <mxPoint x="1420" y="385" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="1275" y="385" />
+              <mxPoint x="1275" y="700" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e37" value="Overdue Status (UPDATE)" style="rounded=0;html=1;dashed=0;strokeColor=#2E7D32;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=9;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="v14">
+          <mxGeometry relative="1" as="geometry" x="-0.65">
+            <mxPoint x="1420" y="396" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1315" y="718" />
+              <mxPoint x="1315" y="396" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e38" value="Reminder Alert Row (INSERT)" style="rounded=0;html=1;dashed=0;strokeColor=#2E75B6;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=9;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="v14">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1420" y="745" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e39" value="Scheduled Assessment Reminder" style="rounded=0;html=1;dashed=0;strokeColor=#B45309;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=9;fontColor=#111827;labelBackgroundColor=#FFFFFF;exitX=0.8;exitY=0.92;entryX=0;entryY=0.72;" parent="1" edge="1" source="v14" target="v10">
+          <mxGeometry relative="1" as="geometry" x="0.18">
+            <Array as="points">
+              <mxPoint x="800" y="815" />
+              <mxPoint x="2180" y="815" />
+              <mxPoint x="2180" y="777" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e40" value="Offering Lookup" style="rounded=0;html=1;dashed=1;dashPattern=6 4;strokeColor=#2E75B6;strokeWidth=1.5;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=9;fontColor=#111827;labelBackgroundColor=#FFFFFF;exitX=0.6;exitY=0.05;entryX=0;entryY=0.35;" parent="1" edge="1" source="v11" target="v19">
+          <mxGeometry relative="1" as="geometry" x="0.35">
+            <Array as="points">
+              <mxPoint x="750" y="152" />
+              <mxPoint x="1890" y="152" />
+              <mxPoint x="1890" y="197" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e41" value="New Module Payload" style="rounded=0;html=1;dashed=1;dashPattern=6 4;strokeColor=#2E75B6;strokeWidth=1.5;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=9;fontColor=#111827;labelBackgroundColor=#FFFFFF;exitX=0.85;exitY=0.22;entryX=0.5;entryY=0;" parent="1" edge="1" source="v11" target="v20">
+          <mxGeometry relative="1" as="geometry" x="0.25">
+            <Array as="points">
+              <mxPoint x="1850" y="202" />
+              <mxPoint x="1850" y="295" />
+              <mxPoint x="2060" y="295" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e42" value="Standing Refresh Trigger" style="rounded=0;html=1;dashed=1;dashPattern=6 4;strokeColor=#2E75B6;strokeWidth=1.5;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=9;fontColor=#111827;labelBackgroundColor=#FFFFFF;exitX=0.72;exitY=0.05;entryX=0;entryY=0.35;" parent="1" edge="1" source="v13" target="v21">
+          <mxGeometry relative="1" as="geometry" x="0.45">
+            <Array as="points">
+              <mxPoint x="780" y="468" />
+              <mxPoint x="1890" y="468" />
+              <mxPoint x="1890" y="537" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e43" value="Daily Summary Trigger" style="rounded=0;html=1;dashed=1;dashPattern=6 4;strokeColor=#2E75B6;strokeWidth=1.5;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=9;fontColor=#111827;labelBackgroundColor=#FFFFFF;exitX=0.85;exitY=0.1;entryX=0.5;entryY=1;" parent="1" edge="1" source="v14" target="v21">
+          <mxGeometry relative="1" as="geometry" x="0.32">
+            <Array as="points">
+              <mxPoint x="1355" y="688" />
+              <mxPoint x="1355" y="635" />
+              <mxPoint x="2060" y="635" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v44" value="&lt;font color='#5B2C8E' style='font-size:9px;'&gt;&lt;b&gt;Note:&lt;/b&gt; &lt;code&gt;3.1&lt;/code&gt;/&lt;code&gt;3.1b&lt;/code&gt; share &lt;code&gt;scoreValidation.ts&lt;/code&gt;. Added &lt;code&gt;UC 3.5&lt;/code&gt; Exception Audit reads &lt;code&gt;v_module_exceptions&lt;/code&gt; (CW ≠ 100%, DQ risk, overdue).&lt;/font&gt;" style="rounded=1;arcSize=15;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#5B2C8E;strokeWidth=0.9;fontFamily=Helvetica;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="65" y="842" width="920" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="v45" value="" style="rounded=1;arcSize=2;whiteSpace=wrap;html=1;fillColor=#F4F7FB;strokeColor=#8A6D00;strokeWidth=2;" parent="1" vertex="1">
+          <mxGeometry x="30" y="922" width="2540" height="688" as="geometry" />
+        </mxCell>
+        <mxCell id="v46" value="&lt;b style='font-size:14px;color:#FFFFFF;'&gt;PANEL B — Explosion of Subsystem 6. AI Assistance &amp; MCP Safety Gate (Processes 6.1–6.3)&lt;/b&gt;&amp;nbsp;&amp;nbsp;&lt;span style='font-size:11px;color:#FFF8E1;'&gt;Balanced With Level 1 Diagram 04&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#8A6D00;strokeColor=#8A6D00;align=left;spacingLeft=18;verticalAlign=middle;fontFamily=Helvetica;" parent="1" vertex="1">
+          <mxGeometry x="30" y="922" width="2540" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="v47" value="&lt;b style='font-size:13px;color:#1F3864;'&gt;Student&lt;/b&gt;&lt;br/&gt;&lt;span style='color:#595959;font-size:10px;'&gt;(PBA)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EDF2F8;strokeColor=#1F3864;strokeWidth=2;fontFamily=Helvetica;" parent="1" vertex="1">
+          <mxGeometry x="65" y="1005" width="165" height="225" as="geometry" />
+        </mxCell>
+        <mxCell id="v48" value="&lt;b style='font-size:12px;color:#8A6D00;'&gt;External AI&lt;br/&gt;MCP Client&lt;/b&gt;&lt;br/&gt;&lt;span style='color:#595959;font-size:10px;'&gt;(PBA · stdio)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FDF8E6;strokeColor=#8A6D00;strokeWidth=2;fontFamily=Helvetica;" parent="1" vertex="1">
+          <mxGeometry x="65" y="1280" width="165" height="270" as="geometry" />
+        </mxCell>
+        <mxCell id="v49" value="&lt;b style='font-size:12px;color:#0E7490;'&gt;Local MLX Sidecar /&lt;br/&gt;Obsidian Vault&lt;/b&gt;&lt;br/&gt;&lt;span style='color:#595959;font-size:10px;'&gt;(ESA)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E8F6F8;strokeColor=#0E7490;strokeWidth=2;fontFamily=Helvetica;" parent="1" vertex="1">
+          <mxGeometry x="2330" y="1000" width="205" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="v50" value="&lt;b style='font-size:12px;color:#8A6D00;'&gt;Gemini AI API&lt;/b&gt;&lt;br/&gt;&lt;span style='color:#595959;font-size:10px;'&gt;(ESA · BYOK)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FDF8E6;strokeColor=#8A6D00;strokeWidth=2;fontFamily=Helvetica;" parent="1" vertex="1">
+          <mxGeometry x="2330" y="1170" width="205" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="v51" value="&lt;b style='color:#8A6D00;'&gt;6.1 Query Local&lt;br/&gt;AI Assistant&lt;/b&gt;&lt;br/&gt;&lt;font color='#595959' style='font-size:9px;'&gt;MLX sidecar / Gemini BYOK&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#8A6D00;strokeWidth=2.3;fontFamily=Helvetica;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="600" y="1005" width="260" height="135" as="geometry" />
+        </mxCell>
+        <mxCell id="v52" value="&lt;b style='color:#8A6D00;'&gt;6.2 Query Database&lt;br/&gt;via MCP&lt;/b&gt;&lt;br/&gt;&lt;font color='#595959' style='font-size:9px;'&gt;Read-only SELECT guard&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#8A6D00;strokeWidth=2.3;fontFamily=Helvetica;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="600" y="1200" width="260" height="135" as="geometry" />
+        </mxCell>
+        <mxCell id="v53" value="&lt;b style='color:#8A6D00;'&gt;6.3 Stage &amp; Review&lt;br/&gt;MCP Proposal&lt;/b&gt;&lt;br/&gt;&lt;font color='#595959' style='font-size:9px;'&gt;SAVEPOINT dry-run &amp; UI gate&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#8A6D00;strokeWidth=2.3;fontFamily=Helvetica;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="600" y="1395" width="260" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="v54" value="&lt;b&gt;D2–D5&lt;/b&gt;&amp;nbsp;&amp;nbsp;|&amp;nbsp;&amp;nbsp;&lt;b&gt;Live Academic Tables | SQLite&lt;/b&gt;&lt;br/&gt;&lt;font color='#595959' style='font-size:9px;'&gt;read-only MCP queries, dry-run &amp;amp; approved apply&lt;/font&gt;" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=0;right=0;fillColor=#E8F6F8;strokeColor=#0E7490;strokeWidth=2;fontFamily=Helvetica;fontSize=10;fontColor=#111827;align=left;spacingLeft=12;spacingRight=8;" parent="1" vertex="1">
+          <mxGeometry x="1420" y="1200" width="405" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="v55" value="&lt;b&gt;D6&lt;/b&gt;&amp;nbsp;&amp;nbsp;|&amp;nbsp;&amp;nbsp;&lt;b&gt;PendingAiMigrations | SQLite&lt;/b&gt;&lt;br/&gt;&lt;font color='#595959' style='font-size:9px;'&gt;staged proposals: PENDING | ACCEPTED | REJECTED&lt;/font&gt;" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=0;right=0;fillColor=#FDF8E6;strokeColor=#8A6D00;strokeWidth=2;fontFamily=Helvetica;fontSize=10;fontColor=#111827;align=left;spacingLeft=12;spacingRight=8;" parent="1" vertex="1">
+          <mxGeometry x="1420" y="1420" width="405" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="v56" value="&lt;b&gt;Invoke UC 5.2&#10;Read Vault Context&lt;/b&gt;" style="shape=offPageConnector;whiteSpace=wrap;html=1;size=0.28;fillColor=#EBF3FA;strokeColor=#2E75B6;strokeWidth=2;fontFamily=Helvetica;fontSize=10;fontColor=#1F3864;align=center;verticalAlign=top;spacingTop=8;" parent="1" vertex="1">
+          <mxGeometry x="1950" y="1005" width="220" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="v57" value="&lt;b&gt;Invoke UC 5.3&#10;Emit DataChangedBus Refresh&lt;/b&gt;" style="shape=offPageConnector;whiteSpace=wrap;html=1;size=0.28;fillColor=#EBF3FA;strokeColor=#2E75B6;strokeWidth=2;fontFamily=Helvetica;fontSize=10;fontColor=#1F3864;align=center;verticalAlign=top;spacingTop=8;" parent="1" vertex="1">
+          <mxGeometry x="1950" y="1420" width="220" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="e58" value="AI Question &amp; Prompt Context" style="rounded=0;html=1;dashed=0;strokeColor=#1F3864;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=10;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" target="v51">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="230" y="1052" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e59" value="AI Assistant Answer" style="rounded=0;html=1;dashed=0;strokeColor=#2E75B6;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=10;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="v51">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="230" y="1098" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e60" value="AI Review Decision" style="rounded=0;html=1;dashed=0;strokeColor=#1F3864;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=9;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" target="v53">
+          <mxGeometry relative="1" as="geometry" x="-0.55">
+            <mxPoint x="230" y="1185" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="440" y="1185" />
+              <mxPoint x="440" y="1432" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e61" value="AI Diff Preview" style="rounded=0;html=1;dashed=0;strokeColor=#2E75B6;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=9;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="v53">
+          <mxGeometry relative="1" as="geometry" x="0.55">
+            <mxPoint x="230" y="1212" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="410" y="1458" />
+              <mxPoint x="410" y="1212" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e62" value="Read-Only SQL Query Request" style="rounded=0;html=1;dashed=0;strokeColor=#8A6D00;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=9;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" target="v52">
+          <mxGeometry relative="1" as="geometry" x="-0.35">
+            <mxPoint x="230" y="1300" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="485" y="1300" />
+              <mxPoint x="485" y="1255" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e63" value="Read-Only Query Result JSON" style="rounded=0;html=1;dashed=0;strokeColor=#8A6D00;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=9;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="v52">
+          <mxGeometry relative="1" as="geometry" x="0.35">
+            <mxPoint x="230" y="1345" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="515" y="1295" />
+              <mxPoint x="515" y="1345" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e64" value="Proposed SQL Change Script" style="rounded=0;html=1;dashed=0;strokeColor=#8A6D00;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=9;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" target="v53">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="230" y="1490" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e65" value="Dry-Run Diff Summary JSON" style="rounded=0;html=1;dashed=0;strokeColor=#8A6D00;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=9;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="v53">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="230" y="1522" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e66" value="Query Result Rows (READ)" style="rounded=0;html=1;dashed=0;strokeColor=#0E7490;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=9;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" target="v52">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1420" y="1242" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e67" value="Validated SELECT Statement" style="rounded=0;html=1;dashed=0;strokeColor=#0E7490;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=9;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="v52">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1420" y="1272" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e68" value="Pre/Post Snapshot Rows (READ)" style="rounded=0;html=1;dashed=0;strokeColor=#0E7490;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=9;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" target="v53">
+          <mxGeometry relative="1" as="geometry" x="0.35">
+            <mxPoint x="1420" y="1280" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="1230" y="1280" />
+              <mxPoint x="1230" y="1412" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e69" value="Approved SQL Changes (SAVEPOINT/COMMIT)" style="rounded=0;html=1;dashed=0;strokeColor=#0E7490;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=9;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="v53">
+          <mxGeometry relative="1" as="geometry" x="-0.12">
+            <mxPoint x="1420" y="1296" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1275" y="1432" />
+              <mxPoint x="1275" y="1296" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e70" value="Staged Proposal / Status (INSERT/UPDATE)" style="rounded=0;html=1;dashed=0;strokeColor=#8A6D00;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=9;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" source="v53">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1420" y="1460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e71" value="Pending Proposal Rows (READ)" style="rounded=0;html=1;dashed=0;strokeColor=#8A6D00;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=9;fontColor=#111827;labelBackgroundColor=#FFFFFF;" parent="1" edge="1" target="v53">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1420" y="1490" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e72" value="Local Inference Request / LLM Completion Text" style="rounded=0;html=1;dashed=0;strokeColor=#0E7490;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=9;fontColor=#111827;labelBackgroundColor=#FFFFFF;startArrow=block;startFill=1;exitX=0.85;exitY=0.1;entryX=0;entryY=0.5;" parent="1" edge="1" source="v51" target="v49">
+          <mxGeometry relative="1" as="geometry" x="0.18">
+            <Array as="points">
+              <mxPoint x="820" y="982" />
+              <mxPoint x="2220" y="982" />
+              <mxPoint x="2220" y="1065" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e73" value="BYOK Prompt Payload / Completion JSON" style="rounded=0;html=1;dashed=0;strokeColor=#8A6D00;strokeWidth=1.3;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=9;fontColor=#111827;labelBackgroundColor=#FFFFFF;startArrow=block;startFill=1;exitX=0.92;exitY=0.68;entryX=0;entryY=0.5;" parent="1" edge="1" source="v51" target="v50">
+          <mxGeometry relative="1" as="geometry" x="-0.2">
+            <Array as="points">
+              <mxPoint x="1855" y="1096" />
+              <mxPoint x="1855" y="1225" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e74" value="Obsidian Index Lookup" style="rounded=0;html=1;dashed=1;dashPattern=6 4;strokeColor=#2E75B6;strokeWidth=1.5;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=9;fontColor=#111827;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.3;entryX=0;entryY=0.5;" parent="1" edge="1" source="v51" target="v56">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e75" value="Post-ACCEPTED Refresh" style="rounded=0;html=1;dashed=1;dashPattern=6 4;strokeColor=#2E75B6;strokeWidth=1.5;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=9;fontColor=#111827;labelBackgroundColor=#FFFFFF;exitX=0.65;exitY=0.98;entryX=0.5;entryY=1;" parent="1" edge="1" source="v53" target="v57">
+          <mxGeometry relative="1" as="geometry" x="0.22">
+            <Array as="points">
+              <mxPoint x="770" y="1560" />
+              <mxPoint x="2060" y="1560" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v76" value="" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#F4F7FB;strokeColor=#2E75B6;strokeWidth=1.2;" parent="1" vertex="1">
+          <mxGeometry x="30" y="1634" width="2540" height="118" as="geometry" />
+        </mxCell>
+        <mxCell id="v77" value="&lt;b style='color:#1F3864;font-size:12px;'&gt;UP INF 271 Notation Key — Diagram 05 (Mid-Level DFD, Level 2)&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Helvetica;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="48" y="1642" width="2504" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="v78" value="&lt;b&gt;PROCESS X.Y&lt;/b&gt;" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#2E7D32;strokeColor=none;fontColor=#FFFFFF;fontFamily=Helvetica;fontSize=10;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="48.0" y="1668" width="165" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v79" value="Individual Use Cases matching Diagram 01 &amp; FDD 03 inside Subsystems 3. and 6." style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontFamily=Helvetica;fontSize=10;fontColor=#111827;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="48.0" y="1694" width="612.0" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="v80" value="&lt;b&gt;OPEN DATA STORE&lt;/b&gt;" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#0E7490;strokeColor=none;fontColor=#FFFFFF;fontFamily=Helvetica;fontSize=10;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="674.0" y="1668" width="165" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v81" value="Rule 5: Parallel horizontal-line SQLite stores. READ arrow ALWAYS points away from store!" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontFamily=Helvetica;fontSize=10;fontColor=#111827;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="674.0" y="1694" width="612.0" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="v82" value="&lt;b&gt;INVOKE PENTAGON&lt;/b&gt;" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#2E75B6;strokeColor=none;fontColor=#FFFFFF;fontFamily=Helvetica;fontSize=10;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1300.0" y="1668" width="165" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v83" value="Blue downward pentagon marking reusable cross-subsystem UC call (first allowed at Level 2)." style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontFamily=Helvetica;fontSize=10;fontColor=#111827;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1300.0" y="1694" width="612.0" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="v84" value="&lt;b&gt;BALANCING RULE&lt;/b&gt;" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#1F3864;strokeColor=none;fontColor=#FFFFFF;fontFamily=Helvetica;fontSize=10;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1926.0" y="1668" width="165" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v85" value="All external entities &amp; flows sum 1:1 back to Subsystem 3. &amp; 6. bubbles in Level 1 Diagram 04." style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontFamily=Helvetica;fontSize=10;fontColor=#111827;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1926.0" y="1694" width="612.0" height="50" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

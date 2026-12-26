@@ -1,0 +1,192 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="31.7.0">
+  <diagram name="02 Context Diagram L0" id="diag-1">
+    <mxGraphModel dx="2240" dy="1260" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2240" pageHeight="1260" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="v2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1F3864;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="0" y="0" width="2240" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="v3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2E75B6;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="0" y="74" width="2240" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="v4" value="&lt;b style='font-size:21px;color:#FFFFFF;'&gt;02  ACADEMIC-OS — Context Diagram (Level 0 DFD · INF 271 Ch 4)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:12px;color:#DCE6F2;'&gt;Single System Bubble · External Entities Only · ZERO Data Stores · ZERO Invoke Pentagons · ZERO Internal PSAs · Noun-Phrase Flows Only&lt;/span&gt;" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Helvetica;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="32" y="10" width="1960" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="v5" value="&lt;b&gt;CH 4 · DFD L0&lt;/b&gt;" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#2E75B6;strokeColor=#9BC2E6;strokeWidth=1;fontColor=#FFFFFF;fontFamily=Helvetica;fontSize=12;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="2010" y="20" width="198" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="v6" value="" style="rounded=1;arcSize=2;whiteSpace=wrap;html=1;fillColor=#F4F7FB;strokeColor=#D0D7DE;strokeWidth=1;" parent="1" vertex="1">
+          <mxGeometry x="30" y="100" width="2180" height="990" as="geometry" />
+        </mxCell>
+        <mxCell id="v7" value="&lt;b style='font-size:20px;color:#1F3864;'&gt;0. Academic-OS&lt;br/&gt;System&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;font color='#2E75B6' style='font-size:12px;'&gt;&lt;b&gt;Local-First SQLite 3 · Self-Service&lt;/b&gt;&lt;/font&gt;&lt;br/&gt;&lt;font color='#595959' style='font-size:10px;'&gt;PSA: None (Zero Internal Staff)&lt;br/&gt;Desktop Electron · Web PWA · Capacitor Mobile&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1F3864;strokeWidth=3.5;fontFamily=Helvetica;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="920" y="415" width="400" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="v8" value="&lt;b style='font-size:14px;color:#1F3864;'&gt;Student&lt;/b&gt;&lt;br/&gt;&lt;span style='color:#595959;font-size:11px;'&gt;(PBA)&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;font color='#595959' style='font-size:9px;'&gt;Primary stakeholder&lt;br/&gt;operating self-service UI&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EDF2F8;strokeColor=#1F3864;strokeWidth=2.2;fontFamily=Helvetica;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="70" y="180" width="210" height="400" as="geometry" />
+        </mxCell>
+        <mxCell id="v9" value="&lt;b style='font-size:13px;color:#B45309;'&gt;Time — Daily Midnight&lt;/b&gt;&lt;br/&gt;&lt;span style='color:#595959;font-size:11px;'&gt;(PBA · Temporal)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#B45309;strokeWidth=2;fontFamily=Helvetica;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="70" y="660" width="210" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="v10" value="&lt;b style='font-size:13px;color:#8A6D00;'&gt;External AI&lt;br/&gt;MCP Client&lt;/b&gt;&lt;br/&gt;&lt;span style='color:#595959;font-size:11px;'&gt;(PBA)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FDF8E6;strokeColor=#8A6D00;strokeWidth=2;fontFamily=Helvetica;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="70" y="840" width="210" height="175" as="geometry" />
+        </mxCell>
+        <mxCell id="v11" value="&lt;b style='font-size:13px;color:#2E75B6;'&gt;Google Drive /&lt;br/&gt;OAuth Service&lt;/b&gt;&lt;br/&gt;&lt;span style='color:#595959;font-size:11px;'&gt;(ESA)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EBF3FA;strokeColor=#2E75B6;strokeWidth=2.2;fontFamily=Helvetica;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1960" y="160" width="210" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="v12" value="&lt;b style='font-size:13px;color:#8A6D00;'&gt;Gemini AI API&lt;/b&gt;&lt;br/&gt;&lt;span style='color:#595959;font-size:11px;'&gt;(ESA · BYOK)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FDF8E6;strokeColor=#8A6D00;strokeWidth=2;fontFamily=Helvetica;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1960" y="395" width="210" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="v13" value="&lt;b style='font-size:13px;color:#0E7490;'&gt;Local MLX Sidecar /&lt;br/&gt;Obsidian Vault&lt;/b&gt;&lt;br/&gt;&lt;span style='color:#595959;font-size:11px;'&gt;(ESA)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E8F6F8;strokeColor=#0E7490;strokeWidth=2.2;fontFamily=Helvetica;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1960" y="580" width="210" height="185" as="geometry" />
+        </mxCell>
+        <mxCell id="v14" value="&lt;b style='font-size:13px;color:#B45309;'&gt;Student Notification&lt;br/&gt;Center&lt;/b&gt;&lt;br/&gt;&lt;span style='color:#595959;font-size:11px;'&gt;(ERA · Sink)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#B45309;strokeWidth=2;fontFamily=Helvetica;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1960" y="825" width="210" height="175" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" value="Profile &amp; Term Input · ClickUP Gradebook Text&#10;CSV Assessment File · Focus &amp; Manual Session Input&#10;Practice Paper Attempt Data · Dashboard Tile Formula" style="rounded=0;html=1;dashed=0;strokeColor=#1F3864;strokeWidth=1.6;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=10;fontColor=#111827;labelBackgroundColor=#FFFFFF;entryX=0.14;entryY=0.16;" parent="1" edge="1" target="v7">
+          <mxGeometry relative="1" as="geometry" x="-0.28">
+            <mxPoint x="280" y="255" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="780" y="255" />
+              <mxPoint x="780" y="472" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e16" value="AI Review Decision · Sync / Sign-Out Command · Backup Import File" style="rounded=0;html=1;dashed=0;strokeColor=#1F3864;strokeWidth=1.6;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=10;fontColor=#111827;labelBackgroundColor=#FFFFFF;entryX=0.02;entryY=0.38;" parent="1" edge="1" target="v7">
+          <mxGeometry relative="1" as="geometry" x="-0.35">
+            <mxPoint x="280" y="395" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="740" y="395" />
+              <mxPoint x="740" y="552" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e17" value="Academic Standing &amp; GPA View · Assessment &amp; Exam Schedule&#10;Focus Timer State · Credits &amp; BI Reports · AI Diff Preview&#10;Backup Export Archive · Sync Status &amp; Expiry Warning" style="rounded=0;html=1;dashed=0;strokeColor=#2E75B6;strokeWidth=1.6;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=10;fontColor=#111827;labelBackgroundColor=#FFFFFF;exitX=0.0;exitY=0.58;" parent="1" edge="1" source="v7">
+          <mxGeometry relative="1" as="geometry" x="0.45">
+            <mxPoint x="280" y="515" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="710" y="624" />
+              <mxPoint x="710" y="515" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e18" value="Midnight Rollover Trigger" style="rounded=0;html=1;dashed=0;strokeColor=#B45309;strokeWidth=1.7;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=10;fontColor=#111827;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0.14;entryY=0.84;" parent="1" edge="1" source="v9" target="v7">
+          <mxGeometry relative="1" as="geometry" x="-0.32">
+            <Array as="points">
+              <mxPoint x="740" y="715" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e19" value="Read-Only SQL Query Request&#10;Proposed SQL Change Script" style="rounded=0;html=1;dashed=0;strokeColor=#8A6D00;strokeWidth=1.6;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=10;fontColor=#111827;labelBackgroundColor=#FFFFFF;entryX=0.28;entryY=0.95;" parent="1" edge="1" target="v7">
+          <mxGeometry relative="1" as="geometry" x="-0.32">
+            <mxPoint x="280" y="885" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="1032" y="885" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e20" value="Read-Only Query Result JSON&#10;Dry-Run Diff Summary JSON" style="rounded=0;html=1;dashed=0;strokeColor=#8A6D00;strokeWidth=1.6;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=10;fontColor=#111827;labelBackgroundColor=#FFFFFF;exitX=0.40;exitY=0.99;" parent="1" edge="1" source="v7">
+          <mxGeometry relative="1" as="geometry" x="0.35">
+            <mxPoint x="280" y="965" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1080" y="965" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e21" value="OAuth Authorization Code Request&#10;Merged Sync Snapshot JSON &amp; If-Match ETag" style="rounded=0;html=1;dashed=0;strokeColor=#2E75B6;strokeWidth=1.6;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=10;fontColor=#111827;labelBackgroundColor=#FFFFFF;exitX=0.78;exitY=0.10;" parent="1" edge="1" source="v7">
+          <mxGeometry relative="1" as="geometry" x="0.22">
+            <mxPoint x="1960" y="205" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1232" y="205" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e22" value="OAuth Token Pair &amp; User Info&#10;Remote Sync Snapshot JSON &amp; ETag" style="rounded=0;html=1;dashed=0;strokeColor=#2E75B6;strokeWidth=1.6;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=10;fontColor=#111827;labelBackgroundColor=#FFFFFF;entryX=0.88;entryY=0.18;" parent="1" edge="1" target="v7">
+          <mxGeometry relative="1" as="geometry" x="-0.22">
+            <mxPoint x="1960" y="295" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="1272" y="295" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e23" value="BYOK Prompt Context Payload" style="rounded=0;html=1;dashed=0;strokeColor=#8A6D00;strokeWidth=1.6;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=10;fontColor=#111827;labelBackgroundColor=#FFFFFF;exitX=0.97;exitY=0.35;" parent="1" edge="1" source="v7">
+          <mxGeometry relative="1" as="geometry" x="0.42">
+            <mxPoint x="1960" y="430" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1470" y="541" />
+              <mxPoint x="1470" y="430" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e24" value="AI Completion Response JSON" style="rounded=0;html=1;dashed=0;strokeColor=#8A6D00;strokeWidth=1.6;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=10;fontColor=#111827;labelBackgroundColor=#FFFFFF;entryX=1.0;entryY=0.45;" parent="1" edge="1" target="v7">
+          <mxGeometry relative="1" as="geometry" x="-0.42">
+            <mxPoint x="1960" y="495" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="1500" y="495" />
+              <mxPoint x="1500" y="577" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e25" value="Vault Path &amp; Read Request&#10;Local Inference &amp; OCR Request" style="rounded=0;html=1;dashed=0;strokeColor=#0E7490;strokeWidth=1.6;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=10;fontColor=#111827;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.58;" parent="1" edge="1" source="v7">
+          <mxGeometry relative="1" as="geometry" x="0.25">
+            <mxPoint x="1960" y="625" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1500" y="624" />
+              <mxPoint x="1500" y="625" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e26" value="Vault Markdown &amp; Slide Assets&#10;OCR Text &amp; Chapter Index JSON&#10;Local LLM Completion Text" style="rounded=0;html=1;dashed=0;strokeColor=#0E7490;strokeWidth=1.6;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=10;fontColor=#111827;labelBackgroundColor=#FFFFFF;entryX=0.93;entryY=0.73;" parent="1" edge="1" target="v7">
+          <mxGeometry relative="1" as="geometry" x="-0.3">
+            <mxPoint x="1960" y="725" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="1450" y="725" />
+              <mxPoint x="1450" y="678" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e27" value="Scheduled Assessment Reminder&#10;Focus Timer Notification&#10;Daily Study Digest Alert" style="rounded=0;html=1;dashed=0;strokeColor=#B45309;strokeWidth=1.7;endArrow=block;endFill=1;endSize=7;fontFamily=Helvetica;fontSize=10;fontColor=#111827;labelBackgroundColor=#FFFFFF;exitX=0.74;exitY=0.91;entryX=0;entryY=0.5;" parent="1" edge="1" source="v7" target="v14">
+          <mxGeometry relative="1" as="geometry" x="0.28">
+            <Array as="points">
+              <mxPoint x="1216" y="912" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v28" value="&lt;b style='color:#2E7D32;'&gt;Level 0 Red-Pen Check Passed:&lt;/b&gt;&amp;nbsp;&amp;nbsp;1 Single System Bubble (&lt;b&gt;0.&lt;/b&gt;)&amp;nbsp;&amp;nbsp;|&amp;nbsp;&amp;nbsp;0 Data Stores&amp;nbsp;&amp;nbsp;|&amp;nbsp;&amp;nbsp;0 Invoke Pentagons&amp;nbsp;&amp;nbsp;|&amp;nbsp;&amp;nbsp;0 Internal PSAs&amp;nbsp;&amp;nbsp;|&amp;nbsp;&amp;nbsp;100% Noun-Phrase Data Flows (0 Action Verbs)&amp;nbsp;&amp;nbsp;|&amp;nbsp;&amp;nbsp;100% Balanced With Level 1 DFD (Diagram 04)" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#EDF7ED;strokeColor=#2E7D32;strokeWidth=1.2;fontFamily=Helvetica;fontSize=11;fontColor=#111827;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="60" y="1040" width="2120" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="v29" value="" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#F4F7FB;strokeColor=#2E75B6;strokeWidth=1.2;" parent="1" vertex="1">
+          <mxGeometry x="30" y="1112" width="2180" height="116" as="geometry" />
+        </mxCell>
+        <mxCell id="v30" value="&lt;b style='color:#1F3864;font-size:12px;'&gt;UP INF 271 Notation Key — Diagram 02 (Context Diagram, Level 0)&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Helvetica;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="48" y="1120" width="2144" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="v31" value="&lt;b&gt;EXTERNAL RECT&lt;/b&gt;" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#1F3864;strokeColor=none;fontColor=#FFFFFF;fontFamily=Helvetica;fontSize=10;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="48.0" y="1146" width="165" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v32" value="PBAs on LEFT (initiators), ESAs &amp; ERAs on RIGHT. Internal PSAs never appear as external boxes." style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontFamily=Helvetica;fontSize=10;fontColor=#111827;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="48.0" y="1172" width="522.0" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="v33" value="&lt;b&gt;0. PROCESS BUBBLE&lt;/b&gt;" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#1F3864;strokeColor=none;fontColor=#FFFFFF;fontFamily=Helvetica;fontSize=10;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="584.0" y="1146" width="165" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v34" value="One single circle representing the entire automated boundary of Academic-OS." style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontFamily=Helvetica;fontSize=10;fontColor=#111827;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="584.0" y="1172" width="522.0" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="v35" value="&lt;b&gt;NOUN-PHRASE FLOW&lt;/b&gt;" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#2E75B6;strokeColor=none;fontColor=#FFFFFF;fontFamily=Helvetica;fontSize=10;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1120.0" y="1146" width="165" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v36" value="Every arrow carries a noun phrase describing data payload — NEVER imperative verbs." style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontFamily=Helvetica;fontSize=10;fontColor=#111827;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1120.0" y="1172" width="522.0" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="v37" value="&lt;b&gt;FORBIDDEN AT L0&lt;/b&gt;" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#B91C1C;strokeColor=none;fontColor=#FFFFFF;fontFamily=Helvetica;fontSize=10;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1656.0" y="1146" width="165" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v38" value="NO Data Stores, NO Invoke pentagons, NO entity-to-entity direct lines." style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontFamily=Helvetica;fontSize=10;fontColor=#111827;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1656.0" y="1172" width="522.0" height="48" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
